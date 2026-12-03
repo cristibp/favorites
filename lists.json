@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "defaultListId": "etfs-eu",
+  "defaultListId": "stocks-us",
   "lists": [
     {
       "id": "etfs-eu",
