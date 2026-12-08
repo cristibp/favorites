@@ -236,6 +236,16 @@
       "pinned": [
         "^VIX"
       ]
+    },
+    {
+      "id": "metal-mxepqb82",
+      "name": "Metal",
+      "icon": "⭐",
+      "color": "#3B82F6",
+      "symbols": [],
+      "pinned": [],
+      "createdAt": "2026-12-08T13:06:11.665Z",
+      "updatedAt": "2026-12-08T13:06:11.665Z"
     }
   ]
 }
