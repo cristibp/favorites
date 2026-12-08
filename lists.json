@@ -242,10 +242,13 @@
       "name": "Metal",
       "icon": "⭐",
       "color": "#3B82F6",
-      "symbols": [],
+      "symbols": [
+        "BTC-USD",
+        "SLV"
+      ],
       "pinned": [],
       "createdAt": "2026-12-08T13:06:11.665Z",
-      "updatedAt": "2026-12-08T13:06:11.665Z"
+      "updatedAt": "2026-12-08T13:16:17.151Z"
     }
   ]
 }
