@@ -249,9 +249,11 @@
         "BTC-USD",
         "SLV"
       ],
-      "pinned": [],
+      "pinned": [
+        "BTC-USD"
+      ],
       "createdAt": "2026-12-08T13:06:11.665Z",
-      "updatedAt": "2026-12-08T13:16:17.151Z"
+      "updatedAt": "2026-12-08T20:11:26.397Z"
     }
   ]
 }
