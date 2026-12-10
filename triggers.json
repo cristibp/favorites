@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "triggers": [
+    {
+      "id": "trg-seed-rsi-webn-de-0",
+      "symbol": "WEBN.DE",
+      "metric": "rsi",
+      "valueMode": "absolute",
+      "condition": "below",
+      "targetValue": 40,
+      "referenceValue": null,
+      "effectiveTarget": 40,
+      "sendToDiscord": true,
+      "enabled": true,
+      "note": "RSI <= 40 (implicit)",
+      "createdAt": "2026-12-10T11:25:04.467Z",
+      "updatedAt": "2026-12-10T11:25:04.467Z",
+      "lastCheckedAt": null,
+      "lastValue": null,
+      "triggeredAt": null,
+      "lastTriggeredValue": null
+    },
+    {
+      "id": "trg-seed-rsi-iwda-as-1",
+      "symbol": "IWDA.AS",
+      "metric": "rsi",
+      "valueMode": "absolute",
+      "condition": "below",
+      "targetValue": 40,
+      "referenceValue": null,
+      "effectiveTarget": 40,
+      "sendToDiscord": true,
+      "enabled": true,
+      "note": "RSI <= 40 (implicit)",
+      "createdAt": "2026-12-10T11:25:04.467Z",
+      "updatedAt": "2026-12-10T11:25:04.467Z",
+      "lastCheckedAt": null,
+      "lastValue": null,
+      "triggeredAt": null,
+      "lastTriggeredValue": null
+    },
+    {
+      "id": "trg-seed-rsi-cnud-de-2",
+      "symbol": "CNUD.DE",
+      "metric": "rsi",
+      "valueMode": "absolute",
+      "condition": "below",
+      "targetValue": 40,
+      "referenceValue": null,
+      "effectiveTarget": 40,
+      "sendToDiscord": true,
+      "enabled": true,
+      "note": "RSI <= 40 (implicit)",
+      "createdAt": "2026-12-10T11:25:04.467Z",
+      "updatedAt": "2026-12-10T11:25:04.467Z",
+      "lastCheckedAt": null,
+      "lastValue": null,
+      "triggeredAt": null,
+      "lastTriggeredValue": null
+    }
+  ]
+}
