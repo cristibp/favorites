@@ -2,6 +2,26 @@
   "version": 1,
   "triggers": [
     {
+      "id": "trg-googl-mxhp4d7a-o3o5",
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "currency": "USD",
+      "metric": "price",
+      "valueMode": "absolute",
+      "condition": "below",
+      "targetValue": 274,
+      "referenceValue": null,
+      "effectiveTarget": 274,
+      "sendToDiscord": true,
+      "enabled": true,
+      "createdAt": "2026-12-10T15:12:26.325Z",
+      "updatedAt": "2026-12-10T15:12:26.325Z",
+      "lastCheckedAt": null,
+      "lastValue": null,
+      "triggeredAt": null,
+      "lastTriggeredValue": null
+    },
+    {
       "id": "trg-seed-rsi-webn-de-0",
       "symbol": "WEBN.DE",
       "metric": "rsi",
