@@ -13,13 +13,13 @@
       "referenceValue": null,
       "effectiveTarget": 274,
       "sendToDiscord": true,
-      "enabled": true,
+      "enabled": false,
       "createdAt": "2026-12-10T15:12:26.325Z",
-      "updatedAt": "2026-12-10T15:12:26.325Z",
-      "lastCheckedAt": null,
-      "lastValue": null,
-      "triggeredAt": null,
-      "lastTriggeredValue": null
+      "updatedAt": "2026-12-10T16:48:53.822Z",
+      "lastCheckedAt": "2026-12-10T16:48:53.822Z",
+      "lastValue": 273.93,
+      "triggeredAt": "2026-12-10T16:48:53.822Z",
+      "lastTriggeredValue": 273.93
     },
     {
       "id": "trg-seed-rsi-webn-de-0",
@@ -35,10 +35,12 @@
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
       "updatedAt": "2026-12-10T11:25:04.563Z",
-      "lastCheckedAt": null,
-      "lastValue": null,
+      "lastCheckedAt": "2026-12-10T16:48:53.822Z",
+      "lastValue": 46.39,
       "triggeredAt": null,
-      "lastTriggeredValue": null
+      "lastTriggeredValue": null,
+      "name": "Amu.Prime All Country Wld ETF B",
+      "currency": "EUR"
     },
     {
       "id": "trg-seed-rsi-iwda-as-1",
@@ -54,10 +56,12 @@
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
       "updatedAt": "2026-12-10T11:25:04.563Z",
-      "lastCheckedAt": null,
-      "lastValue": null,
+      "lastCheckedAt": "2026-12-10T16:48:53.822Z",
+      "lastValue": 46.33,
       "triggeredAt": null,
-      "lastTriggeredValue": null
+      "lastTriggeredValue": null,
+      "name": "iShares Core MSCI World UCITS E",
+      "currency": "EUR"
     },
     {
       "id": "trg-seed-rsi-cnud-de-2",
@@ -73,10 +77,12 @@
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
       "updatedAt": "2026-12-10T11:25:04.563Z",
-      "lastCheckedAt": null,
-      "lastValue": null,
+      "lastCheckedAt": "2026-12-10T16:48:53.822Z",
+      "lastValue": 53.11,
       "triggeredAt": null,
-      "lastTriggeredValue": null
+      "lastTriggeredValue": null,
+      "name": "UBS(I)ETF-UBS MSCI Wld S.C.ETFR",
+      "currency": "EUR"
     }
   ]
 }
