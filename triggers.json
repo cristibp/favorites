@@ -2,6 +2,26 @@
   "version": 1,
   "triggers": [
     {
+      "id": "trg-webn-de-mxittbdp-o9qb",
+      "symbol": "WEBN.DE",
+      "name": "Amu.Prime All Country Wld ETF B",
+      "currency": "EUR",
+      "metric": "price",
+      "valueMode": "absolute",
+      "condition": "below",
+      "targetValue": 12.25,
+      "referenceValue": null,
+      "effectiveTarget": 12.25,
+      "sendToDiscord": true,
+      "enabled": true,
+      "createdAt": "2026-12-11T10:11:35.005Z",
+      "updatedAt": "2026-12-11T10:11:35.005Z",
+      "lastCheckedAt": null,
+      "lastValue": null,
+      "triggeredAt": null,
+      "lastTriggeredValue": null
+    },
+    {
       "id": "trg-vow-de-mxitrn7e-abo6",
       "symbol": "VOW.DE",
       "name": "VOLKSWAGEN AG                 I",
