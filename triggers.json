@@ -99,7 +99,7 @@
       "enabled": true,
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
-      "updatedAt": "2026-12-12T09:01:07.841Z",
+      "updatedAt": "2026-12-12T09:01:09.081Z",
       "lastCheckedAt": "2026-12-11T09:48:53.903Z",
       "lastValue": 39.97,
       "triggeredAt": null,
