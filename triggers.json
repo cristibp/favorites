@@ -62,11 +62,14 @@
       "sendToDiscord": true,
       "enabled": true,
       "createdAt": "2026-12-10T15:12:26.325Z",
-      "updatedAt": "2026-12-11T19:29:43.199Z",
+      "updatedAt": "2026-12-12T13:36:20.350Z",
       "lastCheckedAt": "2026-12-10T16:48:53.822Z",
       "lastValue": 273.93,
       "triggeredAt": null,
-      "lastTriggeredValue": null
+      "lastTriggeredValue": null,
+      "autoRearm": true,
+      "rearmIntervalSeconds": 300,
+      "rearmAt": null
     },
     {
       "id": "trg-seed-rsi-webn-de-0",
