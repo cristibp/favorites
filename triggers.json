@@ -84,13 +84,16 @@
       "enabled": true,
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
-      "updatedAt": "2026-12-10T11:25:04.563Z",
+      "updatedAt": "2026-12-12T13:36:28.488Z",
       "lastCheckedAt": "2026-12-11T09:48:53.903Z",
       "lastValue": 40.23,
       "triggeredAt": null,
       "lastTriggeredValue": null,
       "name": "Amu.Prime All Country Wld ETF B",
-      "currency": "EUR"
+      "currency": "EUR",
+      "autoRearm": true,
+      "rearmIntervalSeconds": 300,
+      "rearmAt": null
     },
     {
       "id": "trg-seed-rsi-iwda-as-1",
