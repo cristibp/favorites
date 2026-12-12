@@ -39,11 +39,14 @@
       "sendToDiscord": true,
       "enabled": true,
       "createdAt": "2026-12-11T10:10:17.017Z",
-      "updatedAt": "2026-12-11T10:10:17.017Z",
+      "updatedAt": "2026-12-12T13:36:14.403Z",
       "lastCheckedAt": null,
       "lastValue": null,
       "triggeredAt": null,
-      "lastTriggeredValue": null
+      "lastTriggeredValue": null,
+      "autoRearm": true,
+      "rearmIntervalSeconds": 300,
+      "rearmAt": null
     },
     {
       "id": "trg-googl-mxhp4d7a-o3o5",
