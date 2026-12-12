@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "defaultRearmIntervalSeconds": 300,
   "triggers": [
     {
       "id": "trg-webn-de-mxittbdp-o9qb",
@@ -95,19 +96,19 @@
       "referenceValue": null,
       "effectiveTarget": 40,
       "sendToDiscord": true,
-      "enabled": false,
+      "enabled": true,
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
-      "updatedAt": "2026-12-12T09:01:07.858Z",
+      "updatedAt": "2026-12-12T09:01:07.841Z",
       "lastCheckedAt": "2026-12-11T09:48:53.903Z",
       "lastValue": 39.97,
-      "triggeredAt": "2026-12-11T09:48:53.903Z",
-      "lastTriggeredValue": 39.97,
+      "triggeredAt": null,
+      "lastTriggeredValue": null,
       "name": "iShares Core MSCI World UCITS E",
       "currency": "EUR",
       "autoRearm": true,
       "rearmIntervalSeconds": 300,
-      "rearmAt": "2026-12-11T09:53:53.903Z"
+      "rearmAt": null
     },
     {
       "id": "trg-seed-rsi-cnud-de-2",
