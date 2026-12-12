@@ -98,13 +98,16 @@
       "enabled": false,
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
-      "updatedAt": "2026-12-11T09:48:53.903Z",
+      "updatedAt": "2026-12-12T09:01:06.377Z",
       "lastCheckedAt": "2026-12-11T09:48:53.903Z",
       "lastValue": 39.97,
       "triggeredAt": "2026-12-11T09:48:53.903Z",
       "lastTriggeredValue": 39.97,
       "name": "iShares Core MSCI World UCITS E",
-      "currency": "EUR"
+      "currency": "EUR",
+      "autoRearm": true,
+      "rearmIntervalSeconds": 300,
+      "rearmAt": "2026-12-11T09:53:53.903Z"
     },
     {
       "id": "trg-seed-rsi-cnud-de-2",
