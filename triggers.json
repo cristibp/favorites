@@ -15,11 +15,14 @@
       "sendToDiscord": true,
       "enabled": true,
       "createdAt": "2026-12-11T10:11:35.005Z",
-      "updatedAt": "2026-12-11T10:11:35.005Z",
+      "updatedAt": "2026-12-12T09:00:42.432Z",
       "lastCheckedAt": null,
       "lastValue": null,
       "triggeredAt": null,
-      "lastTriggeredValue": null
+      "lastTriggeredValue": null,
+      "autoRearm": true,
+      "rearmIntervalSeconds": 300,
+      "rearmAt": null
     },
     {
       "id": "trg-vow-de-mxitrn7e-abo6",
