@@ -40,13 +40,14 @@
       "enabled": true,
       "createdAt": "2026-12-11T10:10:17.017Z",
       "updatedAt": "2026-12-12T13:36:14.403Z",
-      "lastCheckedAt": "2026-12-16T11:06:49.410Z",
-      "lastValue": 64.6,
+      "lastCheckedAt": "2026-12-16T11:19:41.281Z",
+      "lastValue": 64.4,
       "triggeredAt": null,
       "lastTriggeredValue": null,
       "autoRearm": true,
       "rearmIntervalSeconds": 300,
-      "rearmAt": null
+      "rearmAt": null,
+      "exchange": "XETRA"
     },
     {
       "id": "trg-googl-mxhp4d7a-o3o5",
@@ -81,19 +82,20 @@
       "referenceValue": null,
       "effectiveTarget": 40,
       "sendToDiscord": true,
-      "enabled": true,
+      "enabled": false,
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
-      "updatedAt": "2026-12-16T11:11:49.410Z",
-      "lastCheckedAt": "2026-12-16T11:06:49.410Z",
-      "lastValue": 39.41,
-      "triggeredAt": null,
-      "lastTriggeredValue": null,
+      "updatedAt": "2026-12-16T11:19:41.281Z",
+      "lastCheckedAt": "2026-12-16T11:19:41.281Z",
+      "lastValue": 39.5,
+      "triggeredAt": "2026-12-16T11:19:41.281Z",
+      "lastTriggeredValue": 39.5,
       "name": "Amu.Prime All Country Wld ETF B",
       "currency": "EUR",
       "autoRearm": true,
       "rearmIntervalSeconds": 300,
-      "rearmAt": null
+      "rearmAt": "2026-12-16T11:24:41.281Z",
+      "exchange": "XETRA"
     },
     {
       "id": "trg-seed-rsi-iwda-as-1",
@@ -133,12 +135,13 @@
       "note": "RSI <= 40 (implicit)",
       "createdAt": "2026-12-10T11:25:04.563Z",
       "updatedAt": "2026-12-10T11:25:04.563Z",
-      "lastCheckedAt": "2026-12-16T11:06:49.410Z",
+      "lastCheckedAt": "2026-12-16T11:19:41.281Z",
       "lastValue": 41.59,
       "triggeredAt": null,
       "lastTriggeredValue": null,
       "name": "UBS(I)ETF-UBS MSCI Wld S.C.ETFR",
-      "currency": "EUR"
+      "currency": "EUR",
+      "exchange": "XETRA"
     }
   ]
 }
