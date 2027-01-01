@@ -1,0 +1,679 @@
+{
+  "version": 1,
+  "accountId": "U7908152",
+  "baseCurrency": "EUR",
+  "earliestDate": "2026-01-06",
+  "latestDate": "2026-12-03",
+  "lastUpdatedAt": "2027-01-01T10:28:59.455Z",
+  "lastSyncedReportDate": "2026-12-31",
+  "totalEntries": 44,
+  "entries": [
+    {
+      "id": "7181327784",
+      "date": "2026-12-03",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR NOV-2026",
+      "amount": 39.58,
+      "fxRateToBase": 0.92437,
+      "amountBase": 36.59,
+      "countryCode": "IE"
+    },
+    {
+      "id": "7181327793",
+      "date": "2026-12-03",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR NOV-2026",
+      "amount": 16.78,
+      "fxRateToBase": 1,
+      "amountBase": 16.78,
+      "countryCode": "IE"
+    },
+    {
+      "id": "7183217691",
+      "date": "2026-12-03",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
+      "amount": -0.5,
+      "fxRateToBase": 1,
+      "amountBase": -0.5,
+      "countryCode": "IE"
+    },
+    {
+      "id": "7183217693",
+      "date": "2026-12-03",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
+      "amount": -1.19,
+      "fxRateToBase": 0.92437,
+      "amountBase": -1.1,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6985447780",
+      "date": "2026-11-04",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR OCT-2026",
+      "amount": 22.32,
+      "fxRateToBase": 1,
+      "amountBase": 22.32,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6985447787",
+      "date": "2026-11-04",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR OCT-2026",
+      "amount": 47.47,
+      "fxRateToBase": 0.89056,
+      "amountBase": 42.27,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6988597220",
+      "date": "2026-11-04",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR OCT-2026",
+      "amount": -1.42,
+      "fxRateToBase": 0.89056,
+      "amountBase": -1.26,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6988597224",
+      "date": "2026-11-04",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR OCT-2026",
+      "amount": -0.67,
+      "fxRateToBase": 1,
+      "amountBase": -0.67,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6797944895",
+      "date": "2026-10-05",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR SEP-2026",
+      "amount": 47.14,
+      "fxRateToBase": 0.89095,
+      "amountBase": 42,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6797944897",
+      "date": "2026-10-05",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR SEP-2026",
+      "amount": 19.16,
+      "fxRateToBase": 1,
+      "amountBase": 19.16,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6803217056",
+      "date": "2026-10-05",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR SEP-2026",
+      "amount": -0.57,
+      "fxRateToBase": 1,
+      "amountBase": -0.57,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6803217058",
+      "date": "2026-10-05",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR SEP-2026",
+      "amount": -1.41,
+      "fxRateToBase": 0.88812,
+      "amountBase": -1.25,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6622588330",
+      "date": "2026-09-04",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR AUG-2026",
+      "amount": -0.54,
+      "fxRateToBase": 1,
+      "amountBase": -0.54,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6622588342",
+      "date": "2026-09-04",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR AUG-2026",
+      "amount": -1.4,
+      "fxRateToBase": 0.86107,
+      "amountBase": -1.21,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6612326417",
+      "date": "2026-09-03",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR AUG-2026",
+      "amount": 46.83,
+      "fxRateToBase": 0.86017,
+      "amountBase": 40.28,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6612326422",
+      "date": "2026-09-03",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR AUG-2026",
+      "amount": 17.88,
+      "fxRateToBase": 1,
+      "amountBase": 17.88,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6438475977",
+      "date": "2026-08-05",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR JUL-2026",
+      "amount": 49.44,
+      "fxRateToBase": 0.86554,
+      "amountBase": 42.79,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6438475980",
+      "date": "2026-08-05",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR JUL-2026",
+      "amount": 15.86,
+      "fxRateToBase": 1,
+      "amountBase": 15.86,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6444149522",
+      "date": "2026-08-05",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUL-2026",
+      "amount": -0.48,
+      "fxRateToBase": 1,
+      "amountBase": -0.48,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6444149524",
+      "date": "2026-08-05",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUL-2026",
+      "amount": -1.48,
+      "fxRateToBase": 0.86776,
+      "amountBase": -1.28,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6267141011",
+      "date": "2026-07-07",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUN-2026",
+      "amount": -0.33,
+      "fxRateToBase": 1,
+      "amountBase": -0.33,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6267141013",
+      "date": "2026-07-07",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUN-2026",
+      "amount": -1.7,
+      "fxRateToBase": 0.87627,
+      "amountBase": -1.49,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6256793723",
+      "date": "2026-07-06",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR JUN-2026",
+      "amount": 56.56,
+      "fxRateToBase": 0.87402,
+      "amountBase": 49.43,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6256793732",
+      "date": "2026-07-06",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR JUN-2026",
+      "amount": 10.9,
+      "fxRateToBase": 1,
+      "amountBase": 10.9,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6078501783",
+      "date": "2026-06-05",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAY-2026",
+      "amount": -0.82,
+      "fxRateToBase": 1,
+      "amountBase": -0.82,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6078501785",
+      "date": "2026-06-05",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAY-2026",
+      "amount": -12.14,
+      "fxRateToBase": 0.8679,
+      "amountBase": -10.54,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6059304974",
+      "date": "2026-06-03",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR MAY-2026",
+      "amount": 4.1,
+      "fxRateToBase": 1,
+      "amountBase": 4.1,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6059304975",
+      "date": "2026-06-03",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR MAY-2026",
+      "amount": 60.7,
+      "fxRateToBase": 0.86222,
+      "amountBase": 52.34,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5874512029",
+      "date": "2026-05-05",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR APR-2026",
+      "amount": 1.98,
+      "fxRateToBase": 1,
+      "amountBase": 1.98,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5874512031",
+      "date": "2026-05-05",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR APR-2026",
+      "amount": 60.01,
+      "fxRateToBase": 0.85522,
+      "amountBase": 51.32,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5881315782",
+      "date": "2026-05-05",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR APR-2026",
+      "amount": -12,
+      "fxRateToBase": 0.85119,
+      "amountBase": -10.21,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5881315786",
+      "date": "2026-05-05",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR APR-2026",
+      "amount": -0.4,
+      "fxRateToBase": 1,
+      "amountBase": -0.4,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5717368363",
+      "date": "2026-04-07",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAR-2026",
+      "amount": -12.81,
+      "fxRateToBase": 0.86231,
+      "amountBase": -11.05,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5710707399",
+      "date": "2026-04-06",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR MAR-2026",
+      "amount": 64.05,
+      "fxRateToBase": 0.86639,
+      "amountBase": 55.49,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5525013767",
+      "date": "2026-03-04",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR FEB-2026",
+      "amount": 60.2,
+      "fxRateToBase": 0.85947,
+      "amountBase": 51.74,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5530849444",
+      "date": "2026-03-04",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR FEB-2026",
+      "amount": -12.04,
+      "fxRateToBase": 0.86139,
+      "amountBase": -10.37,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5366874736",
+      "date": "2026-02-04",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR JAN-2026",
+      "amount": 37.55,
+      "fxRateToBase": 0.84704,
+      "amountBase": 31.81,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5366874745",
+      "date": "2026-02-04",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR JAN-2026",
+      "amount": 8.86,
+      "fxRateToBase": 1,
+      "amountBase": 8.86,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5372401723",
+      "date": "2026-02-04",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR JAN-2026",
+      "amount": -7.51,
+      "fxRateToBase": 0.84901,
+      "amountBase": -6.38,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5372401725",
+      "date": "2026-02-04",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR JAN-2026",
+      "amount": -1.77,
+      "fxRateToBase": 1,
+      "amountBase": -1.77,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5197333744",
+      "date": "2026-01-06",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR DEC-2025",
+      "amount": 34.26,
+      "fxRateToBase": 0.85555,
+      "amountBase": 29.31,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5197333745",
+      "date": "2026-01-06",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR DEC-2025",
+      "amount": 6.32,
+      "fxRateToBase": 1,
+      "amountBase": 6.32,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5201985725",
+      "date": "2026-01-06",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR DEC-2025",
+      "amount": -1.26,
+      "fxRateToBase": 1,
+      "amountBase": -1.26,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5201985727",
+      "date": "2026-01-06",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR DEC-2025",
+      "amount": -6.85,
+      "fxRateToBase": 0.85649,
+      "amountBase": -5.87,
+      "countryCode": "IE"
+    }
+  ],
+  "summary": {
+    "baseCurrency": "EUR",
+    "grossTotalBase": 649.53,
+    "debitTotalBase": 0,
+    "withholdingTaxBase": -69.35,
+    "netTotalBase": 580.18,
+    "ytdNetBase": 580.18,
+    "byCurrency": [
+      {
+        "currency": "USD",
+        "gross": 603.79,
+        "debit": 0,
+        "withholdingTax": -71.95,
+        "net": 531.84,
+        "count": 24
+      },
+      {
+        "currency": "EUR",
+        "gross": 124.16,
+        "debit": 0,
+        "withholdingTax": -7.34,
+        "net": 116.82,
+        "count": 20
+      }
+    ],
+    "byMonth": [
+      {
+        "month": "2026-01",
+        "netBase": 28.5,
+        "count": 4
+      },
+      {
+        "month": "2026-02",
+        "netBase": 32.52,
+        "count": 4
+      },
+      {
+        "month": "2026-03",
+        "netBase": 41.37,
+        "count": 2
+      },
+      {
+        "month": "2026-04",
+        "netBase": 44.44,
+        "count": 2
+      },
+      {
+        "month": "2026-05",
+        "netBase": 42.69,
+        "count": 4
+      },
+      {
+        "month": "2026-06",
+        "netBase": 45.08,
+        "count": 4
+      },
+      {
+        "month": "2026-07",
+        "netBase": 58.51,
+        "count": 4
+      },
+      {
+        "month": "2026-08",
+        "netBase": 56.89,
+        "count": 4
+      },
+      {
+        "month": "2026-09",
+        "netBase": 56.41,
+        "count": 4
+      },
+      {
+        "month": "2026-10",
+        "netBase": 59.34,
+        "count": 4
+      },
+      {
+        "month": "2026-11",
+        "netBase": 62.66,
+        "count": 4
+      },
+      {
+        "month": "2026-12",
+        "netBase": 51.77,
+        "count": 4
+      }
+    ]
+  },
+  "byYear": [
+    {
+      "year": "2026",
+      "baseCurrency": "EUR",
+      "grossBase": 649.53,
+      "debitBase": 0,
+      "withholdingTaxBase": -69.35,
+      "netBase": 580.18,
+      "entryCount": 44,
+      "taxEntryCount": 22,
+      "countryCode": "IE",
+      "earliestDate": "2026-01-06",
+      "latestDate": "2026-12-03",
+      "byCurrency": [
+        {
+          "currency": "USD",
+          "gross": 603.79,
+          "debit": 0,
+          "withholdingTax": -71.95,
+          "net": 531.84,
+          "entryCount": 24
+        },
+        {
+          "currency": "EUR",
+          "gross": 124.16,
+          "debit": 0,
+          "withholdingTax": -7.34,
+          "net": 116.82,
+          "entryCount": 20
+        }
+      ],
+      "byMonth": [
+        {
+          "month": "2026-01",
+          "netBase": 28.5,
+          "count": 4
+        },
+        {
+          "month": "2026-02",
+          "netBase": 32.52,
+          "count": 4
+        },
+        {
+          "month": "2026-03",
+          "netBase": 41.37,
+          "count": 2
+        },
+        {
+          "month": "2026-04",
+          "netBase": 44.44,
+          "count": 2
+        },
+        {
+          "month": "2026-05",
+          "netBase": 42.69,
+          "count": 4
+        },
+        {
+          "month": "2026-06",
+          "netBase": 45.08,
+          "count": 4
+        },
+        {
+          "month": "2026-07",
+          "netBase": 58.51,
+          "count": 4
+        },
+        {
+          "month": "2026-08",
+          "netBase": 56.89,
+          "count": 4
+        },
+        {
+          "month": "2026-09",
+          "netBase": 56.41,
+          "count": 4
+        },
+        {
+          "month": "2026-10",
+          "netBase": 59.34,
+          "count": 4
+        },
+        {
+          "month": "2026-11",
+          "netBase": 62.66,
+          "count": 4
+        },
+        {
+          "month": "2026-12",
+          "netBase": 51.77,
+          "count": 4
+        }
+      ]
+    }
+  ]
+}
