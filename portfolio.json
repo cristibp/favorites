@@ -4,7 +4,7 @@
   "baseCurrency": "EUR",
   "reportDate": "2026-12-31",
   "generatedAt": "20270101;042043",
-  "lastSyncedAt": "2027-01-01T09:20:47.943Z",
+  "lastSyncedAt": "2027-01-01T10:28:57.710Z",
   "totalNavBase": 112542.51,
   "totalPositionsValueBase": 82381.19,
   "totalCostBasisBase": 74938.42,
@@ -491,19 +491,6 @@
   ],
   "dividends": [
     {
-      "id": "7304422925",
-      "date": "2026-12-23",
-      "symbol": "KHC",
-      "yahooSymbol": "KHC",
-      "isin": "US5007541064",
-      "description": "KHC(US5007541064) CASH DIVIDEND USD 0.40 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -0.6,
-      "fxRateToBase": 0.93664,
-      "amountBase": -0.56
-    },
-    {
       "id": "7304422924",
       "date": "2026-12-23",
       "symbol": "KHC",
@@ -517,17 +504,17 @@
       "amountBase": 5.62
     },
     {
-      "id": "7243712365",
-      "date": "2026-12-14",
-      "symbol": "GOOG",
-      "yahooSymbol": "GOOG",
-      "isin": "US02079K1079",
-      "description": "GOOG(US02079K1079) CASH DIVIDEND USD 0.22 PER SHARE - US TAX",
+      "id": "7304422925",
+      "date": "2026-12-23",
+      "symbol": "KHC",
+      "yahooSymbol": "KHC",
+      "isin": "US5007541064",
+      "description": "KHC(US5007541064) CASH DIVIDEND USD 0.40 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.44,
-      "fxRateToBase": 0.93083,
-      "amountBase": -0.41
+      "amount": -0.6,
+      "fxRateToBase": 0.93664,
+      "amountBase": -0.56
     },
     {
       "id": "7243712363",
@@ -543,17 +530,17 @@
       "amountBase": 4.1
     },
     {
-      "id": "7227186300",
-      "date": "2026-12-10",
-      "symbol": "IBM",
-      "yahooSymbol": "IBM.DE",
-      "isin": "US4592001014",
-      "description": "IBM(US4592001014) CASH DIVIDEND USD 1.69 PER SHARE - US TAX",
+      "id": "7243712365",
+      "date": "2026-12-14",
+      "symbol": "GOOG",
+      "yahooSymbol": "GOOG",
+      "isin": "US02079K1079",
+      "description": "GOOG(US02079K1079) CASH DIVIDEND USD 0.22 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.68,
-      "fxRateToBase": 0.92911,
-      "amountBase": -0.63
+      "amount": -0.44,
+      "fxRateToBase": 0.93083,
+      "amountBase": -0.41
     },
     {
       "id": "7227186299",
@@ -569,17 +556,17 @@
       "amountBase": 6.28
     },
     {
-      "id": "7199808265",
-      "date": "2026-12-07",
-      "symbol": "PFE",
-      "yahooSymbol": "PFE",
-      "isin": "US7170811035",
-      "description": "PFE(US7170811035) CASH DIVIDEND USD 0.43 PER SHARE - US TAX",
+      "id": "7227186300",
+      "date": "2026-12-10",
+      "symbol": "IBM",
+      "yahooSymbol": "IBM.DE",
+      "isin": "US4592001014",
+      "description": "IBM(US4592001014) CASH DIVIDEND USD 1.69 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.86,
-      "fxRateToBase": 0.91983,
-      "amountBase": -0.79
+      "amount": -0.68,
+      "fxRateToBase": 0.92911,
+      "amountBase": -0.63
     },
     {
       "id": "7199808264",
@@ -595,41 +582,17 @@
       "amountBase": 7.91
     },
     {
-      "id": "7183217691",
-      "date": "2026-12-03",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.5,
-      "fxRateToBase": 1,
-      "amountBase": -0.5
-    },
-    {
-      "id": "7179544560",
-      "date": "2026-12-03",
-      "symbol": "UPS",
-      "yahooSymbol": "UPS",
-      "isin": "US9113121068",
-      "description": "UPS(US9113121068) CASH DIVIDEND USD 1.64 PER SHARE - US TAX",
+      "id": "7199808265",
+      "date": "2026-12-07",
+      "symbol": "PFE",
+      "yahooSymbol": "PFE",
+      "isin": "US7170811035",
+      "description": "PFE(US7170811035) CASH DIVIDEND USD 0.43 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -18.86,
-      "fxRateToBase": 0.92437,
-      "amountBase": -17.43
-    },
-    {
-      "id": "7183217693",
-      "date": "2026-12-03",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.19,
-      "fxRateToBase": 0.92437,
-      "amountBase": -1.1
+      "amount": -0.86,
+      "fxRateToBase": 0.91983,
+      "amountBase": -0.79
     },
     {
       "id": "7179544552",
@@ -645,17 +608,41 @@
       "amountBase": 174.34
     },
     {
-      "id": "7063226799",
-      "date": "2026-11-16",
-      "symbol": "PG",
-      "yahooSymbol": "PG",
-      "isin": "US7427181091",
-      "description": "PG(US7427181091) CASH DIVIDEND USD 1.0885 PER SHARE - US TAX",
+      "id": "7179544560",
+      "date": "2026-12-03",
+      "symbol": "UPS",
+      "yahooSymbol": "UPS",
+      "isin": "US9113121068",
+      "description": "UPS(US9113121068) CASH DIVIDEND USD 1.64 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.44,
-      "fxRateToBase": 0.90931,
-      "amountBase": -0.4
+      "amount": -18.86,
+      "fxRateToBase": 0.92437,
+      "amountBase": -17.43
+    },
+    {
+      "id": "7183217691",
+      "date": "2026-12-03",
+      "symbol": "",
+      "yahooSymbol": null,
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
+      "type": "withholding_tax",
+      "currency": "EUR",
+      "amount": -0.5,
+      "fxRateToBase": 1,
+      "amountBase": -0.5
+    },
+    {
+      "id": "7183217693",
+      "date": "2026-12-03",
+      "symbol": "",
+      "yahooSymbol": null,
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
+      "type": "withholding_tax",
+      "currency": "USD",
+      "amount": -1.19,
+      "fxRateToBase": 0.92437,
+      "amountBase": -1.1
     },
     {
       "id": "7063226798",
@@ -671,16 +658,17 @@
       "amountBase": 3.96
     },
     {
-      "id": "6988597224",
-      "date": "2026-11-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR OCT-2026",
+      "id": "7063226799",
+      "date": "2026-11-16",
+      "symbol": "PG",
+      "yahooSymbol": "PG",
+      "isin": "US7427181091",
+      "description": "PG(US7427181091) CASH DIVIDEND USD 1.0885 PER SHARE - US TAX",
       "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.67,
-      "fxRateToBase": 1,
-      "amountBase": -0.67
+      "currency": "USD",
+      "amount": -0.44,
+      "fxRateToBase": 0.90931,
+      "amountBase": -0.4
     },
     {
       "id": "6988597220",
@@ -695,17 +683,16 @@
       "amountBase": -1.26
     },
     {
-      "id": "6915468204",
-      "date": "2026-10-23",
-      "symbol": "ORCL",
-      "yahooSymbol": "ORCL",
-      "isin": "US68389X1054",
-      "description": "ORCL(US68389X1054) CASH DIVIDEND USD 0.50 PER SHARE - US TAX",
+      "id": "6988597224",
+      "date": "2026-11-04",
+      "symbol": "",
+      "yahooSymbol": null,
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR OCT-2026",
       "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.2,
-      "fxRateToBase": 0.89259,
-      "amountBase": -1.07
+      "currency": "EUR",
+      "amount": -0.67,
+      "fxRateToBase": 1,
+      "amountBase": -0.67
     },
     {
       "id": "6915468200",
@@ -719,6 +706,19 @@
       "amount": 12,
       "fxRateToBase": 0.89259,
       "amountBase": 10.71
+    },
+    {
+      "id": "6915468204",
+      "date": "2026-10-23",
+      "symbol": "ORCL",
+      "yahooSymbol": "ORCL",
+      "isin": "US68389X1054",
+      "description": "ORCL(US68389X1054) CASH DIVIDEND USD 0.50 PER SHARE - US TAX",
+      "type": "withholding_tax",
+      "currency": "USD",
+      "amount": -1.2,
+      "fxRateToBase": 0.89259,
+      "amountBase": -1.07
     },
     {
       "id": "6803217056",
@@ -745,19 +745,6 @@
       "amountBase": -1.25
     },
     {
-      "id": "6780262721",
-      "date": "2026-10-01",
-      "symbol": "NKE",
-      "yahooSymbol": "NKE",
-      "isin": "US6541061031",
-      "description": "NKE(US6541061031) CASH DIVIDEND USD 0.41 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.64,
-      "fxRateToBase": 0.88943,
-      "amountBase": -1.46
-    },
-    {
       "id": "6780262719",
       "date": "2026-10-01",
       "symbol": "NKE",
@@ -771,17 +758,17 @@
       "amountBase": 14.59
     },
     {
-      "id": "6743498252",
-      "date": "2026-09-25",
-      "symbol": "KHC",
-      "yahooSymbol": "KHC",
-      "isin": "US5007541064",
-      "description": "KHC(US5007541064) CASH DIVIDEND USD 0.40 PER SHARE - US TAX",
+      "id": "6780262721",
+      "date": "2026-10-01",
+      "symbol": "NKE",
+      "yahooSymbol": "NKE",
+      "isin": "US6541061031",
+      "description": "NKE(US6541061031) CASH DIVIDEND USD 0.41 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.6,
-      "fxRateToBase": 0.87788,
-      "amountBase": -0.53
+      "amount": -1.64,
+      "fxRateToBase": 0.88943,
+      "amountBase": -1.46
     },
     {
       "id": "6743498251",
@@ -797,17 +784,17 @@
       "amountBase": 5.27
     },
     {
-      "id": "6657789217",
-      "date": "2026-09-10",
-      "symbol": "IBM",
-      "yahooSymbol": "IBM.DE",
-      "isin": "US4592001014",
-      "description": "IBM(US4592001014) CASH DIVIDEND USD 1.69 PER SHARE - US TAX",
+      "id": "6743498252",
+      "date": "2026-09-25",
+      "symbol": "KHC",
+      "yahooSymbol": "KHC",
+      "isin": "US5007541064",
+      "description": "KHC(US5007541064) CASH DIVIDEND USD 0.40 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.68,
-      "fxRateToBase": 0.86212,
-      "amountBase": -0.59
+      "amount": -0.6,
+      "fxRateToBase": 0.87788,
+      "amountBase": -0.53
     },
     {
       "id": "6657789216",
@@ -821,6 +808,19 @@
       "amount": 6.76,
       "fxRateToBase": 0.86212,
       "amountBase": 5.83
+    },
+    {
+      "id": "6657789217",
+      "date": "2026-09-10",
+      "symbol": "IBM",
+      "yahooSymbol": "IBM.DE",
+      "isin": "US4592001014",
+      "description": "IBM(US4592001014) CASH DIVIDEND USD 1.69 PER SHARE - US TAX",
+      "type": "withholding_tax",
+      "currency": "USD",
+      "amount": -0.68,
+      "fxRateToBase": 0.86212,
+      "amountBase": -0.59
     },
     {
       "id": "6622588330",
@@ -847,19 +847,6 @@
       "amountBase": -1.21
     },
     {
-      "id": "6612310246",
-      "date": "2026-09-03",
-      "symbol": "UPS",
-      "yahooSymbol": "UPS",
-      "isin": "US9113121068",
-      "description": "UPS(US9113121068) CASH DIVIDEND USD 1.64 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -18.86,
-      "fxRateToBase": 0.86017,
-      "amountBase": -16.22
-    },
-    {
       "id": "6612310245",
       "date": "2026-09-03",
       "symbol": "UPS",
@@ -873,17 +860,17 @@
       "amountBase": 162.23
     },
     {
-      "id": "6595117526",
-      "date": "2026-09-01",
-      "symbol": "PFE",
-      "yahooSymbol": "PFE",
-      "isin": "US7170811035",
-      "description": "PFE(US7170811035) CASH DIVIDEND USD 0.43 PER SHARE - US TAX",
+      "id": "6612310246",
+      "date": "2026-09-03",
+      "symbol": "UPS",
+      "yahooSymbol": "UPS",
+      "isin": "US9113121068",
+      "description": "UPS(US9113121068) CASH DIVIDEND USD 1.64 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.86,
-      "fxRateToBase": 0.86261,
-      "amountBase": -0.74
+      "amount": -18.86,
+      "fxRateToBase": 0.86017,
+      "amountBase": -16.22
     },
     {
       "id": "6595117525",
@@ -899,17 +886,17 @@
       "amountBase": 7.42
     },
     {
-      "id": "6505567988",
-      "date": "2026-08-17",
-      "symbol": "PG",
-      "yahooSymbol": "PG",
-      "isin": "US7427181091",
-      "description": "PG(US7427181091) CASH DIVIDEND USD 1.0885 PER SHARE - US TAX",
+      "id": "6595117526",
+      "date": "2026-09-01",
+      "symbol": "PFE",
+      "yahooSymbol": "PFE",
+      "isin": "US7170811035",
+      "description": "PFE(US7170811035) CASH DIVIDEND USD 0.43 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.44,
-      "fxRateToBase": 0.86358,
-      "amountBase": -0.38
+      "amount": -0.86,
+      "fxRateToBase": 0.86261,
+      "amountBase": -0.74
     },
     {
       "id": "6505567987",
@@ -923,6 +910,19 @@
       "amount": 4.35,
       "fxRateToBase": 0.86358,
       "amountBase": 3.76
+    },
+    {
+      "id": "6505567988",
+      "date": "2026-08-17",
+      "symbol": "PG",
+      "yahooSymbol": "PG",
+      "isin": "US7427181091",
+      "description": "PG(US7427181091) CASH DIVIDEND USD 1.0885 PER SHARE - US TAX",
+      "type": "withholding_tax",
+      "currency": "USD",
+      "amount": -0.44,
+      "fxRateToBase": 0.86358,
+      "amountBase": -0.38
     },
     {
       "id": "6444149522",
@@ -949,19 +949,6 @@
       "amountBase": -1.28
     },
     {
-      "id": "6368271979",
-      "date": "2026-07-24",
-      "symbol": "ORCL",
-      "yahooSymbol": "ORCL",
-      "isin": "US68389X1054",
-      "description": "ORCL(US68389X1054) CASH DIVIDEND USD 0.50 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -0.6,
-      "fxRateToBase": 0.87952,
-      "amountBase": -0.53
-    },
-    {
       "id": "6368271978",
       "date": "2026-07-24",
       "symbol": "ORCL",
@@ -973,6 +960,19 @@
       "amount": 6,
       "fxRateToBase": 0.87952,
       "amountBase": 5.28
+    },
+    {
+      "id": "6368271979",
+      "date": "2026-07-24",
+      "symbol": "ORCL",
+      "yahooSymbol": "ORCL",
+      "isin": "US68389X1054",
+      "description": "ORCL(US68389X1054) CASH DIVIDEND USD 0.50 PER SHARE - US TAX",
+      "type": "withholding_tax",
+      "currency": "USD",
+      "amount": -0.6,
+      "fxRateToBase": 0.87952,
+      "amountBase": -0.53
     },
     {
       "id": "6267141011",
@@ -999,19 +999,6 @@
       "amountBase": -1.49
     },
     {
-      "id": "6233816335",
-      "date": "2026-07-01",
-      "symbol": "NKE",
-      "yahooSymbol": "NKE",
-      "isin": "US6541061031",
-      "description": "NKE(US6541061031) CASH DIVIDEND USD 0.41 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.64,
-      "fxRateToBase": 0.87894,
-      "amountBase": -1.44
-    },
-    {
       "id": "6233816334",
       "date": "2026-07-01",
       "symbol": "NKE",
@@ -1025,17 +1012,17 @@
       "amountBase": 14.41
     },
     {
-      "id": "6207659902",
-      "date": "2026-06-26",
-      "symbol": "KHC",
-      "yahooSymbol": "KHC",
-      "isin": "US5007541064",
-      "description": "KHC(US5007541064) CASH DIVIDEND USD 0.40 PER SHARE - US TAX",
+      "id": "6233816335",
+      "date": "2026-07-01",
+      "symbol": "NKE",
+      "yahooSymbol": "NKE",
+      "isin": "US6541061031",
+      "description": "NKE(US6541061031) CASH DIVIDEND USD 0.41 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.6,
-      "fxRateToBase": 0.87836,
-      "amountBase": -0.53
+      "amount": -1.64,
+      "fxRateToBase": 0.87894,
+      "amountBase": -1.44
     },
     {
       "id": "6207659901",
@@ -1051,17 +1038,17 @@
       "amountBase": 5.27
     },
     {
-      "id": "6188382220",
-      "date": "2026-06-23",
-      "symbol": "VOW",
-      "yahooSymbol": "VOW.DE",
-      "isin": "DE0007664005",
-      "description": "VOW(DE0007664005) CASH DIVIDEND EUR 5.20 PER SHARE - DE TAX",
+      "id": "6207659902",
+      "date": "2026-06-26",
+      "symbol": "KHC",
+      "yahooSymbol": "KHC",
+      "isin": "US5007541064",
+      "description": "KHC(US5007541064) CASH DIVIDEND USD 0.40 PER SHARE - US TAX",
       "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -67.2,
-      "fxRateToBase": 1,
-      "amountBase": -67.2
+      "currency": "USD",
+      "amount": -0.6,
+      "fxRateToBase": 0.87836,
+      "amountBase": -0.53
     },
     {
       "id": "6188382219",
@@ -1077,17 +1064,17 @@
       "amountBase": 254.8
     },
     {
-      "id": "6122718978",
-      "date": "2026-06-12",
-      "symbol": "PFE",
-      "yahooSymbol": "PFE",
-      "isin": "US7170811035",
-      "description": "PFE(US7170811035) CASH DIVIDEND USD 0.43 PER SHARE - US TAX",
+      "id": "6188382220",
+      "date": "2026-06-23",
+      "symbol": "VOW",
+      "yahooSymbol": "VOW.DE",
+      "isin": "DE0007664005",
+      "description": "VOW(DE0007664005) CASH DIVIDEND EUR 5.20 PER SHARE - DE TAX",
       "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -0.86,
-      "fxRateToBase": 0.86448,
-      "amountBase": -0.74
+      "currency": "EUR",
+      "amount": -67.2,
+      "fxRateToBase": 1,
+      "amountBase": -67.2
     },
     {
       "id": "6122718977",
@@ -1103,17 +1090,17 @@
       "amountBase": 7.43
     },
     {
-      "id": "6112141284",
-      "date": "2026-06-10",
-      "symbol": "IBM",
-      "yahooSymbol": "IBM.DE",
-      "isin": "US4592001014",
-      "description": "IBM(US4592001014) CASH DIVIDEND USD 1.69 PER SHARE - US TAX",
+      "id": "6122718978",
+      "date": "2026-06-12",
+      "symbol": "PFE",
+      "yahooSymbol": "PFE",
+      "isin": "US7170811035",
+      "description": "PFE(US7170811035) CASH DIVIDEND USD 0.43 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.68,
-      "fxRateToBase": 0.86364,
-      "amountBase": -0.59
+      "amount": -0.86,
+      "fxRateToBase": 0.86448,
+      "amountBase": -0.74
     },
     {
       "id": "6112141283",
@@ -1127,6 +1114,19 @@
       "amount": 6.76,
       "fxRateToBase": 0.86364,
       "amountBase": 5.84
+    },
+    {
+      "id": "6112141284",
+      "date": "2026-06-10",
+      "symbol": "IBM",
+      "yahooSymbol": "IBM.DE",
+      "isin": "US4592001014",
+      "description": "IBM(US4592001014) CASH DIVIDEND USD 1.69 PER SHARE - US TAX",
+      "type": "withholding_tax",
+      "currency": "USD",
+      "amount": -0.68,
+      "fxRateToBase": 0.86364,
+      "amountBase": -0.59
     },
     {
       "id": "6078501783",
@@ -1153,19 +1153,6 @@
       "amountBase": -10.54
     },
     {
-      "id": "6067053336",
-      "date": "2026-06-04",
-      "symbol": "UPS",
-      "yahooSymbol": "UPS",
-      "isin": "US9113121068",
-      "description": "UPS(US9113121068) CASH DIVIDEND USD 1.64 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -18.86,
-      "fxRateToBase": 0.86128,
-      "amountBase": -16.24
-    },
-    {
       "id": "6067053335",
       "date": "2026-06-04",
       "symbol": "UPS",
@@ -1179,17 +1166,17 @@
       "amountBase": 162.44
     },
     {
-      "id": "5947283039",
-      "date": "2026-05-15",
-      "symbol": "PG",
-      "yahooSymbol": "PG",
-      "isin": "US7427181091",
-      "description": "PG(US7427181091) CASH DIVIDEND USD 1.0885 PER SHARE - US TAX",
+      "id": "6067053336",
+      "date": "2026-06-04",
+      "symbol": "UPS",
+      "yahooSymbol": "UPS",
+      "isin": "US9113121068",
+      "description": "UPS(US9113121068) CASH DIVIDEND USD 1.64 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.44,
-      "fxRateToBase": 0.86019,
-      "amountBase": -0.38
+      "amount": -18.86,
+      "fxRateToBase": 0.86128,
+      "amountBase": -16.24
     },
     {
       "id": "5947283037",
@@ -1205,16 +1192,17 @@
       "amountBase": 3.74
     },
     {
-      "id": "5881315786",
-      "date": "2026-05-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR APR-2026",
+      "id": "5947283039",
+      "date": "2026-05-15",
+      "symbol": "PG",
+      "yahooSymbol": "PG",
+      "isin": "US7427181091",
+      "description": "PG(US7427181091) CASH DIVIDEND USD 1.0885 PER SHARE - US TAX",
       "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.4,
-      "fxRateToBase": 1,
-      "amountBase": -0.4
+      "currency": "USD",
+      "amount": -0.44,
+      "fxRateToBase": 0.86019,
+      "amountBase": -0.38
     },
     {
       "id": "5881315782",
@@ -1229,6 +1217,18 @@
       "amountBase": -10.21
     },
     {
+      "id": "5881315786",
+      "date": "2026-05-05",
+      "symbol": "",
+      "yahooSymbol": null,
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR APR-2026",
+      "type": "withholding_tax",
+      "currency": "EUR",
+      "amount": -0.4,
+      "fxRateToBase": 1,
+      "amountBase": -0.4
+    },
+    {
       "id": "5717368363",
       "date": "2026-04-07",
       "symbol": "",
@@ -1239,19 +1239,6 @@
       "amount": -12.81,
       "fxRateToBase": 0.86231,
       "amountBase": -11.05
-    },
-    {
-      "id": "5689571475",
-      "date": "2026-04-01",
-      "symbol": "NKE",
-      "yahooSymbol": "NKE",
-      "isin": "US6541061031",
-      "description": "NKE(US6541061031) CASH DIVIDEND USD 0.41 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.31,
-      "fxRateToBase": 0.8628,
-      "amountBase": -1.13
     },
     {
       "id": "5689571474",
@@ -1267,17 +1254,17 @@
       "amountBase": 11.32
     },
     {
-      "id": "5663409432",
-      "date": "2026-03-27",
-      "symbol": "KHC",
-      "yahooSymbol": "KHC",
-      "isin": "US5007541064",
-      "description": "KHC(US5007541064) CASH DIVIDEND USD 0.40 PER SHARE - US TAX",
+      "id": "5689571475",
+      "date": "2026-04-01",
+      "symbol": "NKE",
+      "yahooSymbol": "NKE",
+      "isin": "US6541061031",
+      "description": "NKE(US6541061031) CASH DIVIDEND USD 0.41 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.6,
-      "fxRateToBase": 0.86878,
-      "amountBase": -0.52
+      "amount": -1.31,
+      "fxRateToBase": 0.8628,
+      "amountBase": -1.13
     },
     {
       "id": "5663409430",
@@ -1293,17 +1280,17 @@
       "amountBase": 5.21
     },
     {
-      "id": "5654534960",
-      "date": "2026-03-26",
-      "symbol": "WHR",
-      "yahooSymbol": "WHR",
-      "isin": "US9633201069",
-      "description": "WHR(US9633201069) CASH DIVIDEND USD 0.90 PER SHARE - US TAX",
+      "id": "5663409432",
+      "date": "2026-03-27",
+      "symbol": "KHC",
+      "yahooSymbol": "KHC",
+      "isin": "US5007541064",
+      "description": "KHC(US5007541064) CASH DIVIDEND USD 0.40 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -10.53,
-      "fxRateToBase": 0.86744,
-      "amountBase": -9.13
+      "amount": -0.6,
+      "fxRateToBase": 0.86878,
+      "amountBase": -0.52
     },
     {
       "id": "5654534958",
@@ -1319,17 +1306,17 @@
       "amountBase": 91.34
     },
     {
-      "id": "5565872466",
-      "date": "2026-03-10",
-      "symbol": "IBM",
-      "yahooSymbol": "IBM.DE",
-      "isin": "US4592001014",
-      "description": "IBM(US4592001014) CASH DIVIDEND USD 1.68 PER SHARE - US TAX",
+      "id": "5654534960",
+      "date": "2026-03-26",
+      "symbol": "WHR",
+      "yahooSymbol": "WHR",
+      "isin": "US9633201069",
+      "description": "WHR(US9633201069) CASH DIVIDEND USD 0.90 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.67,
-      "fxRateToBase": 0.86454,
-      "amountBase": -0.58
+      "amount": -10.53,
+      "fxRateToBase": 0.86744,
+      "amountBase": -9.13
     },
     {
       "id": "5565872465",
@@ -1345,17 +1332,17 @@
       "amountBase": 5.81
     },
     {
-      "id": "5542135974",
-      "date": "2026-03-06",
-      "symbol": "PFE",
-      "yahooSymbol": "PFE",
-      "isin": "US7170811035",
-      "description": "PFE(US7170811035) CASH DIVIDEND USD 0.43 PER SHARE - US TAX",
+      "id": "5565872466",
+      "date": "2026-03-10",
+      "symbol": "IBM",
+      "yahooSymbol": "IBM.DE",
+      "isin": "US4592001014",
+      "description": "IBM(US4592001014) CASH DIVIDEND USD 1.68 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -0.86,
-      "fxRateToBase": 0.86079,
-      "amountBase": -0.74
+      "amount": -0.67,
+      "fxRateToBase": 0.86454,
+      "amountBase": -0.58
     },
     {
       "id": "5542135972",
@@ -1371,17 +1358,17 @@
       "amountBase": 7.4
     },
     {
-      "id": "5534255896",
-      "date": "2026-03-05",
-      "symbol": "UPS",
-      "yahooSymbol": "UPS",
-      "isin": "US9113121068",
-      "description": "UPS(US9113121068) CASH DIVIDEND USD 1.64 PER SHARE - US TAX",
+      "id": "5542135974",
+      "date": "2026-03-06",
+      "symbol": "PFE",
+      "yahooSymbol": "PFE",
+      "isin": "US7170811035",
+      "description": "PFE(US7170811035) CASH DIVIDEND USD 0.43 PER SHARE - US TAX",
       "type": "withholding_tax",
       "currency": "USD",
-      "amount": -18.86,
-      "fxRateToBase": 0.86139,
-      "amountBase": -16.25
+      "amount": -0.86,
+      "fxRateToBase": 0.86079,
+      "amountBase": -0.74
     },
     {
       "id": "5534255895",
@@ -1397,6 +1384,19 @@
       "amountBase": 162.46
     },
     {
+      "id": "5534255896",
+      "date": "2026-03-05",
+      "symbol": "UPS",
+      "yahooSymbol": "UPS",
+      "isin": "US9113121068",
+      "description": "UPS(US9113121068) CASH DIVIDEND USD 1.64 PER SHARE - US TAX",
+      "type": "withholding_tax",
+      "currency": "USD",
+      "amount": -18.86,
+      "fxRateToBase": 0.86139,
+      "amountBase": -16.25
+    },
+    {
       "id": "5530849444",
       "date": "2026-03-04",
       "symbol": "",
@@ -1407,19 +1407,6 @@
       "amount": -12.04,
       "fxRateToBase": 0.86139,
       "amountBase": -10.37
-    },
-    {
-      "id": "5438465337",
-      "date": "2026-02-17",
-      "symbol": "PG",
-      "yahooSymbol": "PG",
-      "isin": "US7427181091",
-      "description": "PG(US7427181091) CASH DIVIDEND USD 1.0568 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -0.42,
-      "fxRateToBase": 0.84356,
-      "amountBase": -0.35
     },
     {
       "id": "5438465336",
@@ -1435,16 +1422,17 @@
       "amountBase": 3.57
     },
     {
-      "id": "5372401725",
-      "date": "2026-02-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR JAN-2026",
+      "id": "5438465337",
+      "date": "2026-02-17",
+      "symbol": "PG",
+      "yahooSymbol": "PG",
+      "isin": "US7427181091",
+      "description": "PG(US7427181091) CASH DIVIDEND USD 1.0568 PER SHARE - US TAX",
       "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -1.77,
-      "fxRateToBase": 1,
-      "amountBase": -1.77
+      "currency": "USD",
+      "amount": -0.42,
+      "fxRateToBase": 0.84356,
+      "amountBase": -0.35
     },
     {
       "id": "5372401723",
@@ -1457,6 +1445,18 @@
       "amount": -7.51,
       "fxRateToBase": 0.84901,
       "amountBase": -6.38
+    },
+    {
+      "id": "5372401725",
+      "date": "2026-02-04",
+      "symbol": "",
+      "yahooSymbol": null,
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR JAN-2026",
+      "type": "withholding_tax",
+      "currency": "EUR",
+      "amount": -1.77,
+      "fxRateToBase": 1,
+      "amountBase": -1.77
     },
     {
       "id": "5201985725",
@@ -1483,19 +1483,6 @@
       "amountBase": -5.87
     },
     {
-      "id": "5180940522",
-      "date": "2026-01-02",
-      "symbol": "NKE",
-      "yahooSymbol": "NKE",
-      "isin": "US6541061031",
-      "description": "NKE(US6541061031) CASH DIVIDEND USD 0.41 PER SHARE - US TAX",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.31,
-      "fxRateToBase": 0.85326,
-      "amountBase": -1.12
-    },
-    {
       "id": "5180940521",
       "date": "2026-01-02",
       "symbol": "NKE",
@@ -1507,6 +1494,19 @@
       "amount": 13.12,
       "fxRateToBase": 0.85326,
       "amountBase": 11.19
+    },
+    {
+      "id": "5180940522",
+      "date": "2026-01-02",
+      "symbol": "NKE",
+      "yahooSymbol": "NKE",
+      "isin": "US6541061031",
+      "description": "NKE(US6541061031) CASH DIVIDEND USD 0.41 PER SHARE - US TAX",
+      "type": "withholding_tax",
+      "currency": "USD",
+      "amount": -1.31,
+      "fxRateToBase": 0.85326,
+      "amountBase": -1.12
     }
   ],
   "dividendSummary": {
@@ -1680,6 +1680,580 @@
       }
     ]
   },
+  "interest": [
+    {
+      "id": "7181327784",
+      "date": "2026-12-03",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR NOV-2026",
+      "amount": 39.58,
+      "fxRateToBase": 0.92437,
+      "amountBase": 36.59,
+      "countryCode": "IE"
+    },
+    {
+      "id": "7181327793",
+      "date": "2026-12-03",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR NOV-2026",
+      "amount": 16.78,
+      "fxRateToBase": 1,
+      "amountBase": 16.78,
+      "countryCode": "IE"
+    },
+    {
+      "id": "7183217691",
+      "date": "2026-12-03",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
+      "amount": -0.5,
+      "fxRateToBase": 1,
+      "amountBase": -0.5,
+      "countryCode": "IE"
+    },
+    {
+      "id": "7183217693",
+      "date": "2026-12-03",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
+      "amount": -1.19,
+      "fxRateToBase": 0.92437,
+      "amountBase": -1.1,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6985447780",
+      "date": "2026-11-04",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR OCT-2026",
+      "amount": 22.32,
+      "fxRateToBase": 1,
+      "amountBase": 22.32,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6985447787",
+      "date": "2026-11-04",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR OCT-2026",
+      "amount": 47.47,
+      "fxRateToBase": 0.89056,
+      "amountBase": 42.27,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6988597220",
+      "date": "2026-11-04",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR OCT-2026",
+      "amount": -1.42,
+      "fxRateToBase": 0.89056,
+      "amountBase": -1.26,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6988597224",
+      "date": "2026-11-04",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR OCT-2026",
+      "amount": -0.67,
+      "fxRateToBase": 1,
+      "amountBase": -0.67,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6797944895",
+      "date": "2026-10-05",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR SEP-2026",
+      "amount": 47.14,
+      "fxRateToBase": 0.89095,
+      "amountBase": 42,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6797944897",
+      "date": "2026-10-05",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR SEP-2026",
+      "amount": 19.16,
+      "fxRateToBase": 1,
+      "amountBase": 19.16,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6803217056",
+      "date": "2026-10-05",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR SEP-2026",
+      "amount": -0.57,
+      "fxRateToBase": 1,
+      "amountBase": -0.57,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6803217058",
+      "date": "2026-10-05",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR SEP-2026",
+      "amount": -1.41,
+      "fxRateToBase": 0.88812,
+      "amountBase": -1.25,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6622588330",
+      "date": "2026-09-04",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR AUG-2026",
+      "amount": -0.54,
+      "fxRateToBase": 1,
+      "amountBase": -0.54,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6622588342",
+      "date": "2026-09-04",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR AUG-2026",
+      "amount": -1.4,
+      "fxRateToBase": 0.86107,
+      "amountBase": -1.21,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6612326417",
+      "date": "2026-09-03",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR AUG-2026",
+      "amount": 46.83,
+      "fxRateToBase": 0.86017,
+      "amountBase": 40.28,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6612326422",
+      "date": "2026-09-03",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR AUG-2026",
+      "amount": 17.88,
+      "fxRateToBase": 1,
+      "amountBase": 17.88,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6438475977",
+      "date": "2026-08-05",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR JUL-2026",
+      "amount": 49.44,
+      "fxRateToBase": 0.86554,
+      "amountBase": 42.79,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6438475980",
+      "date": "2026-08-05",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR JUL-2026",
+      "amount": 15.86,
+      "fxRateToBase": 1,
+      "amountBase": 15.86,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6444149522",
+      "date": "2026-08-05",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUL-2026",
+      "amount": -0.48,
+      "fxRateToBase": 1,
+      "amountBase": -0.48,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6444149524",
+      "date": "2026-08-05",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUL-2026",
+      "amount": -1.48,
+      "fxRateToBase": 0.86776,
+      "amountBase": -1.28,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6267141011",
+      "date": "2026-07-07",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUN-2026",
+      "amount": -0.33,
+      "fxRateToBase": 1,
+      "amountBase": -0.33,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6267141013",
+      "date": "2026-07-07",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUN-2026",
+      "amount": -1.7,
+      "fxRateToBase": 0.87627,
+      "amountBase": -1.49,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6256793723",
+      "date": "2026-07-06",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR JUN-2026",
+      "amount": 56.56,
+      "fxRateToBase": 0.87402,
+      "amountBase": 49.43,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6256793732",
+      "date": "2026-07-06",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR JUN-2026",
+      "amount": 10.9,
+      "fxRateToBase": 1,
+      "amountBase": 10.9,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6078501783",
+      "date": "2026-06-05",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAY-2026",
+      "amount": -0.82,
+      "fxRateToBase": 1,
+      "amountBase": -0.82,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6078501785",
+      "date": "2026-06-05",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAY-2026",
+      "amount": -12.14,
+      "fxRateToBase": 0.8679,
+      "amountBase": -10.54,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6059304974",
+      "date": "2026-06-03",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR MAY-2026",
+      "amount": 4.1,
+      "fxRateToBase": 1,
+      "amountBase": 4.1,
+      "countryCode": "IE"
+    },
+    {
+      "id": "6059304975",
+      "date": "2026-06-03",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR MAY-2026",
+      "amount": 60.7,
+      "fxRateToBase": 0.86222,
+      "amountBase": 52.34,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5874512029",
+      "date": "2026-05-05",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR APR-2026",
+      "amount": 1.98,
+      "fxRateToBase": 1,
+      "amountBase": 1.98,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5874512031",
+      "date": "2026-05-05",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR APR-2026",
+      "amount": 60.01,
+      "fxRateToBase": 0.85522,
+      "amountBase": 51.32,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5881315782",
+      "date": "2026-05-05",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR APR-2026",
+      "amount": -12,
+      "fxRateToBase": 0.85119,
+      "amountBase": -10.21,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5881315786",
+      "date": "2026-05-05",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR APR-2026",
+      "amount": -0.4,
+      "fxRateToBase": 1,
+      "amountBase": -0.4,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5717368363",
+      "date": "2026-04-07",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAR-2026",
+      "amount": -12.81,
+      "fxRateToBase": 0.86231,
+      "amountBase": -11.05,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5710707399",
+      "date": "2026-04-06",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR MAR-2026",
+      "amount": 64.05,
+      "fxRateToBase": 0.86639,
+      "amountBase": 55.49,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5525013767",
+      "date": "2026-03-04",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR FEB-2026",
+      "amount": 60.2,
+      "fxRateToBase": 0.85947,
+      "amountBase": 51.74,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5530849444",
+      "date": "2026-03-04",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR FEB-2026",
+      "amount": -12.04,
+      "fxRateToBase": 0.86139,
+      "amountBase": -10.37,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5366874736",
+      "date": "2026-02-04",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR JAN-2026",
+      "amount": 37.55,
+      "fxRateToBase": 0.84704,
+      "amountBase": 31.81,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5366874745",
+      "date": "2026-02-04",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR JAN-2026",
+      "amount": 8.86,
+      "fxRateToBase": 1,
+      "amountBase": 8.86,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5372401723",
+      "date": "2026-02-04",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR JAN-2026",
+      "amount": -7.51,
+      "fxRateToBase": 0.84901,
+      "amountBase": -6.38,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5372401725",
+      "date": "2026-02-04",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR JAN-2026",
+      "amount": -1.77,
+      "fxRateToBase": 1,
+      "amountBase": -1.77,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5197333744",
+      "date": "2026-01-06",
+      "currency": "USD",
+      "type": "credit_interest",
+      "description": "USD CREDIT INT FOR DEC-2025",
+      "amount": 34.26,
+      "fxRateToBase": 0.85555,
+      "amountBase": 29.31,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5197333745",
+      "date": "2026-01-06",
+      "currency": "EUR",
+      "type": "credit_interest",
+      "description": "EUR CREDIT INT FOR DEC-2025",
+      "amount": 6.32,
+      "fxRateToBase": 1,
+      "amountBase": 6.32,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5201985725",
+      "date": "2026-01-06",
+      "currency": "EUR",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR DEC-2025",
+      "amount": -1.26,
+      "fxRateToBase": 1,
+      "amountBase": -1.26,
+      "countryCode": "IE"
+    },
+    {
+      "id": "5201985727",
+      "date": "2026-01-06",
+      "currency": "USD",
+      "type": "withholding_tax",
+      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR DEC-2025",
+      "amount": -6.85,
+      "fxRateToBase": 0.85649,
+      "amountBase": -5.87,
+      "countryCode": "IE"
+    }
+  ],
+  "interestSummary": {
+    "baseCurrency": "EUR",
+    "grossTotalBase": 649.53,
+    "debitTotalBase": 0,
+    "withholdingTaxBase": -69.35,
+    "netTotalBase": 580.18,
+    "ytdNetBase": 580.18,
+    "byCurrency": [
+      {
+        "currency": "USD",
+        "gross": 603.79,
+        "debit": 0,
+        "withholdingTax": -71.95,
+        "net": 531.84,
+        "count": 24
+      },
+      {
+        "currency": "EUR",
+        "gross": 124.16,
+        "debit": 0,
+        "withholdingTax": -7.34,
+        "net": 116.82,
+        "count": 20
+      }
+    ],
+    "byMonth": [
+      {
+        "month": "2026-01",
+        "netBase": 28.5,
+        "count": 4
+      },
+      {
+        "month": "2026-02",
+        "netBase": 32.52,
+        "count": 4
+      },
+      {
+        "month": "2026-03",
+        "netBase": 41.37,
+        "count": 2
+      },
+      {
+        "month": "2026-04",
+        "netBase": 44.44,
+        "count": 2
+      },
+      {
+        "month": "2026-05",
+        "netBase": 42.69,
+        "count": 4
+      },
+      {
+        "month": "2026-06",
+        "netBase": 45.08,
+        "count": 4
+      },
+      {
+        "month": "2026-07",
+        "netBase": 58.51,
+        "count": 4
+      },
+      {
+        "month": "2026-08",
+        "netBase": 56.89,
+        "count": 4
+      },
+      {
+        "month": "2026-09",
+        "netBase": 56.41,
+        "count": 4
+      },
+      {
+        "month": "2026-10",
+        "netBase": 59.34,
+        "count": 4
+      },
+      {
+        "month": "2026-11",
+        "netBase": 62.66,
+        "count": 4
+      },
+      {
+        "month": "2026-12",
+        "netBase": 51.77,
+        "count": 4
+      }
+    ]
+  },
   "navHistory": [
     {
       "date": "2026-12-31",
@@ -1687,5 +2261,383 @@
       "cashBase": 30161.32,
       "stockBase": 82381.19
     }
-  ]
+  ],
+  "dividendTaxByYear": [
+    {
+      "year": "2026",
+      "baseCurrency": "EUR",
+      "grossBase": 1169.53,
+      "withholdingTaxBase": -228.03,
+      "netBase": 941.5,
+      "payoutCount": 29,
+      "taxEntryCount": 51,
+      "effectiveTaxRatePct": 19.5,
+      "earliestDate": "2026-01-02",
+      "latestDate": "2026-12-23",
+      "byCurrency": [
+        {
+          "currency": "USD",
+          "gross": 1043.82,
+          "withholdingTax": -176.35,
+          "net": 867.47,
+          "payoutCount": 28
+        },
+        {
+          "currency": "EUR",
+          "gross": 254.8,
+          "withholdingTax": -74.54,
+          "net": 180.26,
+          "payoutCount": 1
+        }
+      ],
+      "byCountry": [
+        {
+          "countryCode": "US",
+          "grossBase": 914.73,
+          "taxBase": -91.48,
+          "netBase": 823.25,
+          "payoutCount": 28,
+          "effectiveTaxRatePct": 10,
+          "byCurrency": [
+            {
+              "currency": "USD",
+              "gross": 1043.82,
+              "withholdingTax": -104.4,
+              "net": 939.42,
+              "payoutCount": 28
+            }
+          ]
+        },
+        {
+          "countryCode": "DE",
+          "grossBase": 254.8,
+          "taxBase": -67.2,
+          "netBase": 187.6,
+          "payoutCount": 1,
+          "effectiveTaxRatePct": 26.37,
+          "byCurrency": [
+            {
+              "currency": "EUR",
+              "gross": 254.8,
+              "withholdingTax": -67.2,
+              "net": 187.6,
+              "payoutCount": 1
+            }
+          ]
+        },
+        {
+          "countryCode": "UNKNOWN",
+          "grossBase": 0,
+          "taxBase": -69.35,
+          "netBase": -69.35,
+          "payoutCount": 0,
+          "effectiveTaxRatePct": null,
+          "byCurrency": [
+            {
+              "currency": "EUR",
+              "gross": 0,
+              "withholdingTax": -7.34,
+              "net": -7.34,
+              "payoutCount": 0
+            },
+            {
+              "currency": "USD",
+              "gross": 0,
+              "withholdingTax": -71.95,
+              "net": -71.95,
+              "payoutCount": 0
+            }
+          ]
+        }
+      ],
+      "bySymbol": [
+        {
+          "symbol": "UPS",
+          "yahooSymbol": "UPS",
+          "grossBase": 661.47,
+          "taxBase": -66.14,
+          "netBase": 595.33,
+          "payoutCount": 4,
+          "effectiveTaxRatePct": 10
+        },
+        {
+          "symbol": "VOW",
+          "yahooSymbol": "VOW.DE",
+          "grossBase": 254.8,
+          "taxBase": -67.2,
+          "netBase": 187.6,
+          "payoutCount": 1,
+          "effectiveTaxRatePct": 26.37
+        },
+        {
+          "symbol": "WHR",
+          "yahooSymbol": "WHR",
+          "grossBase": 91.34,
+          "taxBase": -9.13,
+          "netBase": 82.21,
+          "payoutCount": 1,
+          "effectiveTaxRatePct": 10
+        },
+        {
+          "symbol": "NKE",
+          "yahooSymbol": "NKE",
+          "grossBase": 51.51,
+          "taxBase": -5.15,
+          "netBase": 46.36,
+          "payoutCount": 4,
+          "effectiveTaxRatePct": 10
+        },
+        {
+          "symbol": "PFE",
+          "yahooSymbol": "PFE",
+          "grossBase": 30.16,
+          "taxBase": -3.01,
+          "netBase": 27.15,
+          "payoutCount": 4,
+          "effectiveTaxRatePct": 9.98
+        },
+        {
+          "symbol": "IBM",
+          "yahooSymbol": "IBM.DE",
+          "grossBase": 23.76,
+          "taxBase": -2.39,
+          "netBase": 21.37,
+          "payoutCount": 4,
+          "effectiveTaxRatePct": 10.06
+        },
+        {
+          "symbol": "KHC",
+          "yahooSymbol": "KHC",
+          "grossBase": 21.37,
+          "taxBase": -2.14,
+          "netBase": 19.23,
+          "payoutCount": 4,
+          "effectiveTaxRatePct": 10.01
+        },
+        {
+          "symbol": "ORCL",
+          "yahooSymbol": "ORCL",
+          "grossBase": 15.99,
+          "taxBase": -1.6,
+          "netBase": 14.39,
+          "payoutCount": 2,
+          "effectiveTaxRatePct": 10.01
+        },
+        {
+          "symbol": "PG",
+          "yahooSymbol": "PG",
+          "grossBase": 15.03,
+          "taxBase": -1.51,
+          "netBase": 13.52,
+          "payoutCount": 4,
+          "effectiveTaxRatePct": 10.05
+        },
+        {
+          "symbol": "GOOG",
+          "yahooSymbol": "GOOG",
+          "grossBase": 4.1,
+          "taxBase": -0.41,
+          "netBase": 3.69,
+          "payoutCount": 1,
+          "effectiveTaxRatePct": 10
+        },
+        {
+          "symbol": "OTHER",
+          "yahooSymbol": null,
+          "grossBase": 0,
+          "taxBase": -69.35,
+          "netBase": -69.35,
+          "payoutCount": 0,
+          "effectiveTaxRatePct": null
+        }
+      ],
+      "byMonth": [
+        {
+          "month": "2026-01",
+          "grossBase": 11.19,
+          "taxBase": -8.25,
+          "netBase": 2.94
+        },
+        {
+          "month": "2026-02",
+          "grossBase": 3.57,
+          "taxBase": -8.5,
+          "netBase": -4.93
+        },
+        {
+          "month": "2026-03",
+          "grossBase": 272.22,
+          "taxBase": -37.59,
+          "netBase": 234.63
+        },
+        {
+          "month": "2026-04",
+          "grossBase": 11.32,
+          "taxBase": -12.18,
+          "netBase": -0.86
+        },
+        {
+          "month": "2026-05",
+          "grossBase": 3.74,
+          "taxBase": -10.99,
+          "netBase": -7.25
+        },
+        {
+          "month": "2026-06",
+          "grossBase": 435.78,
+          "taxBase": -96.66,
+          "netBase": 339.12
+        },
+        {
+          "month": "2026-07",
+          "grossBase": 19.69,
+          "taxBase": -3.79,
+          "netBase": 15.9
+        },
+        {
+          "month": "2026-08",
+          "grossBase": 3.76,
+          "taxBase": -2.14,
+          "netBase": 1.62
+        },
+        {
+          "month": "2026-09",
+          "grossBase": 180.75,
+          "taxBase": -19.83,
+          "netBase": 160.92
+        },
+        {
+          "month": "2026-10",
+          "grossBase": 25.3,
+          "taxBase": -4.35,
+          "netBase": 20.95
+        },
+        {
+          "month": "2026-11",
+          "grossBase": 3.96,
+          "taxBase": -2.33,
+          "netBase": 1.63
+        },
+        {
+          "month": "2026-12",
+          "grossBase": 198.25,
+          "taxBase": -21.42,
+          "netBase": 176.83
+        }
+      ]
+    }
+  ],
+  "dividendLedgerMeta": {
+    "source": "github",
+    "path": "dividends.json",
+    "totalEntries": 80,
+    "earliestDate": "2026-01-02",
+    "latestDate": "2026-12-23",
+    "lastUpdatedAt": "2027-01-01T10:28:58.129Z",
+    "lastSyncedReportDate": "2026-12-31"
+  },
+  "interestTaxByYear": [
+    {
+      "year": "2026",
+      "baseCurrency": "EUR",
+      "grossBase": 649.53,
+      "debitBase": 0,
+      "withholdingTaxBase": -69.35,
+      "netBase": 580.18,
+      "entryCount": 44,
+      "taxEntryCount": 22,
+      "countryCode": "IE",
+      "earliestDate": "2026-01-06",
+      "latestDate": "2026-12-03",
+      "byCurrency": [
+        {
+          "currency": "USD",
+          "gross": 603.79,
+          "debit": 0,
+          "withholdingTax": -71.95,
+          "net": 531.84,
+          "entryCount": 24
+        },
+        {
+          "currency": "EUR",
+          "gross": 124.16,
+          "debit": 0,
+          "withholdingTax": -7.34,
+          "net": 116.82,
+          "entryCount": 20
+        }
+      ],
+      "byMonth": [
+        {
+          "month": "2026-01",
+          "netBase": 28.5,
+          "count": 4
+        },
+        {
+          "month": "2026-02",
+          "netBase": 32.52,
+          "count": 4
+        },
+        {
+          "month": "2026-03",
+          "netBase": 41.37,
+          "count": 2
+        },
+        {
+          "month": "2026-04",
+          "netBase": 44.44,
+          "count": 2
+        },
+        {
+          "month": "2026-05",
+          "netBase": 42.69,
+          "count": 4
+        },
+        {
+          "month": "2026-06",
+          "netBase": 45.08,
+          "count": 4
+        },
+        {
+          "month": "2026-07",
+          "netBase": 58.51,
+          "count": 4
+        },
+        {
+          "month": "2026-08",
+          "netBase": 56.89,
+          "count": 4
+        },
+        {
+          "month": "2026-09",
+          "netBase": 56.41,
+          "count": 4
+        },
+        {
+          "month": "2026-10",
+          "netBase": 59.34,
+          "count": 4
+        },
+        {
+          "month": "2026-11",
+          "netBase": 62.66,
+          "count": 4
+        },
+        {
+          "month": "2026-12",
+          "netBase": 51.77,
+          "count": 4
+        }
+      ]
+    }
+  ],
+  "interestLedgerMeta": {
+    "source": "github",
+    "path": "interest.json",
+    "totalEntries": 44,
+    "earliestDate": "2026-01-06",
+    "latestDate": "2026-12-03",
+    "lastUpdatedAt": "2027-01-01T10:28:59.455Z",
+    "lastSyncedReportDate": "2026-12-31"
+  }
 }
