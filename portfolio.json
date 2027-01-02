@@ -2,13 +2,13 @@
   "version": 1,
   "accountId": "U7908152",
   "baseCurrency": "EUR",
-  "reportDate": "2026-12-31",
-  "generatedAt": "20270101;042043",
-  "lastSyncedAt": "2027-01-01T10:28:57.710Z",
-  "totalNavBase": 112542.51,
-  "totalPositionsValueBase": 82381.19,
-  "totalCostBasisBase": 74938.42,
-  "totalUnrealizedPnlBase": 7442.77,
+  "reportDate": "2027-01-01",
+  "generatedAt": "20270102;000011",
+  "lastSyncedAt": "2027-01-02T05:00:14.447Z",
+  "totalNavBase": 112548.58,
+  "totalPositionsValueBase": 82387.26,
+  "totalCostBasisBase": 74944.16,
+  "totalUnrealizedPnlBase": 7443.1,
   "totalUnrealizedPnlPct": 9.93,
   "totalCashBase": 30161.32,
   "positions": [
@@ -25,11 +25,11 @@
       "costBasisMoney": 7098.36,
       "markPrice": 789.74,
       "positionValue": 14215.32,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 13484.23,
-      "costBasisMoneyBase": 6733.29,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 13485.79,
+      "costBasisMoneyBase": 6734.07,
       "unrealizedPnl": 7116.96,
-      "unrealizedPnlBase": 6750.94,
+      "unrealizedPnlBase": 6751.72,
       "unrealizedPnlPct": 100.26,
       "percentOfNav": 16.37,
       "priceSource": "eod"
@@ -47,11 +47,11 @@
       "costBasisMoney": 11158.45,
       "markPrice": 114.05,
       "positionValue": 13115.75,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 12441.21,
-      "costBasisMoneyBase": 10584.57,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 12442.65,
+      "costBasisMoneyBase": 10585.8,
       "unrealizedPnl": 1957.3,
-      "unrealizedPnlBase": 1856.64,
+      "unrealizedPnlBase": 1856.85,
       "unrealizedPnlPct": 17.54,
       "percentOfNav": 15.1,
       "priceSource": "eod"
@@ -113,11 +113,11 @@
       "costBasisMoney": 5357.38,
       "markPrice": 277.68,
       "positionValue": 5553.6,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 5267.98,
-      "costBasisMoneyBase": 5081.85,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 5268.59,
+      "costBasisMoneyBase": 5082.44,
       "unrealizedPnl": 196.22,
-      "unrealizedPnlBase": 186.13,
+      "unrealizedPnlBase": 186.15,
       "unrealizedPnlPct": 3.66,
       "percentOfNav": 6.39,
       "priceSource": "eod"
@@ -135,11 +135,11 @@
       "costBasisMoney": 4854.33,
       "markPrice": 111.04,
       "positionValue": 4441.6,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 4213.17,
-      "costBasisMoneyBase": 4604.67,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 4213.66,
+      "costBasisMoneyBase": 4605.21,
       "unrealizedPnl": -412.73,
-      "unrealizedPnlBase": -391.51,
+      "unrealizedPnlBase": -391.55,
       "unrealizedPnlPct": -8.5,
       "percentOfNav": 5.11,
       "priceSource": "eod"
@@ -185,7 +185,7 @@
       "unrealizedPnl": 200.14,
       "unrealizedPnlBase": 200.14,
       "unrealizedPnlPct": 5.98,
-      "percentOfNav": 4.31,
+      "percentOfNav": 4.3,
       "priceSource": "eod"
     },
     {
@@ -201,11 +201,11 @@
       "costBasisMoney": 11848.06,
       "markPrice": 19.66,
       "positionValue": 3479.82,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 3300.85,
-      "costBasisMoneyBase": 11238.71,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 3301.24,
+      "costBasisMoneyBase": 11240.02,
       "unrealizedPnl": -8368.24,
-      "unrealizedPnlBase": -7937.86,
+      "unrealizedPnlBase": -7938.78,
       "unrealizedPnlPct": -70.63,
       "percentOfNav": 4.01,
       "priceSource": "eod"
@@ -223,11 +223,11 @@
       "costBasisMoney": 1080.94,
       "markPrice": 55.52,
       "positionValue": 3331.2,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 3159.88,
-      "costBasisMoneyBase": 1025.35,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 3160.24,
+      "costBasisMoneyBase": 1025.47,
       "unrealizedPnl": 2250.26,
-      "unrealizedPnlBase": 2134.53,
+      "unrealizedPnlBase": 2134.78,
       "unrealizedPnlPct": 208.18,
       "percentOfNav": 3.84,
       "priceSource": "eod"
@@ -267,11 +267,11 @@
       "costBasisMoney": 1699.29,
       "markPrice": 78.7,
       "positionValue": 2361,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 2239.57,
-      "costBasisMoneyBase": 1611.89,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 2239.83,
+      "costBasisMoneyBase": 1612.08,
       "unrealizedPnl": 661.71,
-      "unrealizedPnlBase": 627.68,
+      "unrealizedPnlBase": 627.75,
       "unrealizedPnlPct": 38.94,
       "percentOfNav": 2.72,
       "priceSource": "eod"
@@ -289,9 +289,9 @@
       "costBasisMoney": 2051.04,
       "markPrice": 202.2,
       "positionValue": 2022,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 1918.01,
-      "costBasisMoneyBase": 1945.55,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 1918.23,
+      "costBasisMoneyBase": 1945.78,
       "unrealizedPnl": -29.04,
       "unrealizedPnlBase": -27.55,
       "unrealizedPnlPct": -1.42,
@@ -311,11 +311,11 @@
       "costBasisMoney": 1026.32,
       "markPrice": 139.67,
       "positionValue": 1815.71,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 1722.33,
-      "costBasisMoneyBase": 973.53,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 1722.53,
+      "costBasisMoneyBase": 973.64,
       "unrealizedPnl": 789.39,
-      "unrealizedPnlBase": 748.8,
+      "unrealizedPnlBase": 748.88,
       "unrealizedPnlPct": 76.92,
       "percentOfNav": 2.09,
       "priceSource": "eod"
@@ -333,11 +333,11 @@
       "costBasisMoney": 1249.09,
       "markPrice": 139.26,
       "positionValue": 1392.6,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 1320.98,
-      "costBasisMoneyBase": 1184.85,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 1321.13,
+      "costBasisMoneyBase": 1184.99,
       "unrealizedPnl": 143.51,
-      "unrealizedPnlBase": 136.13,
+      "unrealizedPnlBase": 136.15,
       "unrealizedPnlPct": 11.49,
       "percentOfNav": 1.6,
       "priceSource": "eod"
@@ -355,11 +355,11 @@
       "costBasisMoney": 2157.4,
       "markPrice": 32.44,
       "positionValue": 1297.6,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 1230.86,
-      "costBasisMoneyBase": 2046.44,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 1231.01,
+      "costBasisMoneyBase": 2046.68,
       "unrealizedPnl": -859.8,
-      "unrealizedPnlBase": -815.58,
+      "unrealizedPnlBase": -815.67,
       "unrealizedPnlPct": -39.85,
       "percentOfNav": 1.49,
       "priceSource": "eod"
@@ -399,11 +399,11 @@
       "costBasisMoney": 552.34,
       "markPrice": 172.63,
       "positionValue": 690.52,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 655.01,
-      "costBasisMoneyBase": 523.93,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 655.08,
+      "costBasisMoneyBase": 523.99,
       "unrealizedPnl": 138.18,
-      "unrealizedPnlBase": 131.08,
+      "unrealizedPnlBase": 131.09,
       "unrealizedPnlPct": 25.02,
       "percentOfNav": 0.8,
       "priceSource": "eod"
@@ -421,11 +421,11 @@
       "costBasisMoney": 1058.72,
       "markPrice": 12.41,
       "positionValue": 682.55,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 647.45,
-      "costBasisMoneyBase": 1004.27,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 647.52,
+      "costBasisMoneyBase": 1004.38,
       "unrealizedPnl": -376.17,
-      "unrealizedPnlBase": -356.82,
+      "unrealizedPnlBase": -356.86,
       "unrealizedPnlPct": -35.53,
       "percentOfNav": 0.79,
       "priceSource": "eod"
@@ -443,11 +443,11 @@
       "costBasisMoney": 462.68,
       "markPrice": 26.41,
       "positionValue": 528.2,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 501.03,
-      "costBasisMoneyBase": 438.89,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 501.09,
+      "costBasisMoneyBase": 438.94,
       "unrealizedPnl": 65.52,
-      "unrealizedPnlBase": 62.15,
+      "unrealizedPnlBase": 62.16,
       "unrealizedPnlPct": 14.16,
       "percentOfNav": 0.61,
       "priceSource": "eod"
@@ -465,11 +465,11 @@
       "costBasisMoney": 393.33,
       "markPrice": 24.07,
       "positionValue": 361.05,
-      "fxRateToBase": 0.94857,
-      "positionValueBase": 342.48,
-      "costBasisMoneyBase": 373.11,
+      "fxRateToBase": 0.94868,
+      "positionValueBase": 342.52,
+      "costBasisMoneyBase": 373.15,
       "unrealizedPnl": -32.28,
-      "unrealizedPnlBase": -30.62,
+      "unrealizedPnlBase": -30.63,
       "unrealizedPnlPct": -8.21,
       "percentOfNav": 0.42,
       "priceSource": "eod"
@@ -621,30 +621,6 @@
       "amountBase": -17.43
     },
     {
-      "id": "7183217691",
-      "date": "2026-12-03",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.5,
-      "fxRateToBase": 1,
-      "amountBase": -0.5
-    },
-    {
-      "id": "7183217693",
-      "date": "2026-12-03",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR NOV-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.19,
-      "fxRateToBase": 0.92437,
-      "amountBase": -1.1
-    },
-    {
       "id": "7063226798",
       "date": "2026-11-16",
       "symbol": "PG",
@@ -671,30 +647,6 @@
       "amountBase": -0.4
     },
     {
-      "id": "6988597220",
-      "date": "2026-11-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR OCT-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.42,
-      "fxRateToBase": 0.89056,
-      "amountBase": -1.26
-    },
-    {
-      "id": "6988597224",
-      "date": "2026-11-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR OCT-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.67,
-      "fxRateToBase": 1,
-      "amountBase": -0.67
-    },
-    {
       "id": "6915468200",
       "date": "2026-10-23",
       "symbol": "ORCL",
@@ -719,30 +671,6 @@
       "amount": -1.2,
       "fxRateToBase": 0.89259,
       "amountBase": -1.07
-    },
-    {
-      "id": "6803217056",
-      "date": "2026-10-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR SEP-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.57,
-      "fxRateToBase": 1,
-      "amountBase": -0.57
-    },
-    {
-      "id": "6803217058",
-      "date": "2026-10-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR SEP-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.41,
-      "fxRateToBase": 0.88812,
-      "amountBase": -1.25
     },
     {
       "id": "6780262719",
@@ -823,30 +751,6 @@
       "amountBase": -0.59
     },
     {
-      "id": "6622588330",
-      "date": "2026-09-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR AUG-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.54,
-      "fxRateToBase": 1,
-      "amountBase": -0.54
-    },
-    {
-      "id": "6622588342",
-      "date": "2026-09-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR AUG-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.4,
-      "fxRateToBase": 0.86107,
-      "amountBase": -1.21
-    },
-    {
       "id": "6612310245",
       "date": "2026-09-03",
       "symbol": "UPS",
@@ -925,30 +829,6 @@
       "amountBase": -0.38
     },
     {
-      "id": "6444149522",
-      "date": "2026-08-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUL-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.48,
-      "fxRateToBase": 1,
-      "amountBase": -0.48
-    },
-    {
-      "id": "6444149524",
-      "date": "2026-08-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUL-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.48,
-      "fxRateToBase": 0.86776,
-      "amountBase": -1.28
-    },
-    {
       "id": "6368271978",
       "date": "2026-07-24",
       "symbol": "ORCL",
@@ -973,30 +853,6 @@
       "amount": -0.6,
       "fxRateToBase": 0.87952,
       "amountBase": -0.53
-    },
-    {
-      "id": "6267141011",
-      "date": "2026-07-07",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUN-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.33,
-      "fxRateToBase": 1,
-      "amountBase": -0.33
-    },
-    {
-      "id": "6267141013",
-      "date": "2026-07-07",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 3% ON CREDIT INT FOR JUN-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -1.7,
-      "fxRateToBase": 0.87627,
-      "amountBase": -1.49
     },
     {
       "id": "6233816334",
@@ -1129,30 +985,6 @@
       "amountBase": -0.59
     },
     {
-      "id": "6078501783",
-      "date": "2026-06-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAY-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.82,
-      "fxRateToBase": 1,
-      "amountBase": -0.82
-    },
-    {
-      "id": "6078501785",
-      "date": "2026-06-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAY-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -12.14,
-      "fxRateToBase": 0.8679,
-      "amountBase": -10.54
-    },
-    {
       "id": "6067053335",
       "date": "2026-06-04",
       "symbol": "UPS",
@@ -1203,42 +1035,6 @@
       "amount": -0.44,
       "fxRateToBase": 0.86019,
       "amountBase": -0.38
-    },
-    {
-      "id": "5881315782",
-      "date": "2026-05-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR APR-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -12,
-      "fxRateToBase": 0.85119,
-      "amountBase": -10.21
-    },
-    {
-      "id": "5881315786",
-      "date": "2026-05-05",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR APR-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -0.4,
-      "fxRateToBase": 1,
-      "amountBase": -0.4
-    },
-    {
-      "id": "5717368363",
-      "date": "2026-04-07",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR MAR-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -12.81,
-      "fxRateToBase": 0.86231,
-      "amountBase": -11.05
     },
     {
       "id": "5689571474",
@@ -1397,18 +1193,6 @@
       "amountBase": -16.25
     },
     {
-      "id": "5530849444",
-      "date": "2026-03-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR FEB-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -12.04,
-      "fxRateToBase": 0.86139,
-      "amountBase": -10.37
-    },
-    {
       "id": "5438465336",
       "date": "2026-02-17",
       "symbol": "PG",
@@ -1433,54 +1217,6 @@
       "amount": -0.42,
       "fxRateToBase": 0.84356,
       "amountBase": -0.35
-    },
-    {
-      "id": "5372401723",
-      "date": "2026-02-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR JAN-2026",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -7.51,
-      "fxRateToBase": 0.84901,
-      "amountBase": -6.38
-    },
-    {
-      "id": "5372401725",
-      "date": "2026-02-04",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR JAN-2026",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -1.77,
-      "fxRateToBase": 1,
-      "amountBase": -1.77
-    },
-    {
-      "id": "5201985725",
-      "date": "2026-01-06",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR DEC-2025",
-      "type": "withholding_tax",
-      "currency": "EUR",
-      "amount": -1.26,
-      "fxRateToBase": 1,
-      "amountBase": -1.26
-    },
-    {
-      "id": "5201985727",
-      "date": "2026-01-06",
-      "symbol": "",
-      "yahooSymbol": null,
-      "description": "WITHHOLDING @ 20% ON CREDIT INT FOR DEC-2025",
-      "type": "withholding_tax",
-      "currency": "USD",
-      "amount": -6.85,
-      "fxRateToBase": 0.85649,
-      "amountBase": -5.87
     },
     {
       "id": "5180940521",
@@ -1512,9 +1248,9 @@
   "dividendSummary": {
     "baseCurrency": "EUR",
     "grossTotalBase": 1169.53,
-    "withholdingTaxBase": -228.03,
-    "netTotalBase": 941.5,
-    "ytdNetBase": 941.5,
+    "withholdingTaxBase": -158.68,
+    "netTotalBase": 1010.85,
+    "ytdNetBase": 0,
     "bySymbol": [
       {
         "symbol": "UPS",
@@ -1595,88 +1331,80 @@
         "taxBase": -0.41,
         "netBase": 3.69,
         "payoutCount": 1
-      },
-      {
-        "symbol": "OTHER",
-        "yahooSymbol": null,
-        "grossBase": 0,
-        "taxBase": -69.35,
-        "netBase": -69.35,
-        "payoutCount": 0
       }
     ],
     "byMonth": [
       {
         "month": "2026-01",
         "grossBase": 11.19,
-        "taxBase": -8.25,
-        "netBase": 2.94
+        "taxBase": -1.12,
+        "netBase": 10.07
       },
       {
         "month": "2026-02",
         "grossBase": 3.57,
-        "taxBase": -8.5,
-        "netBase": -4.93
+        "taxBase": -0.35,
+        "netBase": 3.22
       },
       {
         "month": "2026-03",
         "grossBase": 272.22,
-        "taxBase": -37.59,
-        "netBase": 234.63
+        "taxBase": -27.22,
+        "netBase": 245
       },
       {
         "month": "2026-04",
         "grossBase": 11.32,
-        "taxBase": -12.18,
-        "netBase": -0.86
+        "taxBase": -1.13,
+        "netBase": 10.19
       },
       {
         "month": "2026-05",
         "grossBase": 3.74,
-        "taxBase": -10.99,
-        "netBase": -7.25
+        "taxBase": -0.38,
+        "netBase": 3.36
       },
       {
         "month": "2026-06",
         "grossBase": 435.78,
-        "taxBase": -96.66,
-        "netBase": 339.12
+        "taxBase": -85.3,
+        "netBase": 350.48
       },
       {
         "month": "2026-07",
         "grossBase": 19.69,
-        "taxBase": -3.79,
-        "netBase": 15.9
+        "taxBase": -1.97,
+        "netBase": 17.72
       },
       {
         "month": "2026-08",
         "grossBase": 3.76,
-        "taxBase": -2.14,
-        "netBase": 1.62
+        "taxBase": -0.38,
+        "netBase": 3.38
       },
       {
         "month": "2026-09",
         "grossBase": 180.75,
-        "taxBase": -19.83,
-        "netBase": 160.92
+        "taxBase": -18.08,
+        "netBase": 162.67
       },
       {
         "month": "2026-10",
         "grossBase": 25.3,
-        "taxBase": -4.35,
-        "netBase": 20.95
+        "taxBase": -2.53,
+        "netBase": 22.77
       },
       {
         "month": "2026-11",
         "grossBase": 3.96,
-        "taxBase": -2.33,
-        "netBase": 1.63
+        "taxBase": -0.4,
+        "netBase": 3.56
       },
       {
         "month": "2026-12",
         "grossBase": 198.25,
-        "taxBase": -21.42,
-        "netBase": 176.83
+        "taxBase": -19.82,
+        "netBase": 178.43
       }
     ]
   },
@@ -2172,7 +1900,7 @@
     "debitTotalBase": 0,
     "withholdingTaxBase": -69.35,
     "netTotalBase": 580.18,
-    "ytdNetBase": 580.18,
+    "ytdNetBase": 0,
     "byCurrency": [
       {
         "currency": "USD",
@@ -2260,6 +1988,12 @@
       "navBase": 112542.51,
       "cashBase": 30161.32,
       "stockBase": 82381.19
+    },
+    {
+      "date": "2027-01-01",
+      "navBase": 112548.58,
+      "cashBase": 30161.32,
+      "stockBase": 82387.26
     }
   ],
   "dividendTaxByYear": [
@@ -2267,26 +2001,26 @@
       "year": "2026",
       "baseCurrency": "EUR",
       "grossBase": 1169.53,
-      "withholdingTaxBase": -228.03,
-      "netBase": 941.5,
+      "withholdingTaxBase": -158.68,
+      "netBase": 1010.85,
       "payoutCount": 29,
-      "taxEntryCount": 51,
-      "effectiveTaxRatePct": 19.5,
+      "taxEntryCount": 29,
+      "effectiveTaxRatePct": 13.57,
       "earliestDate": "2026-01-02",
       "latestDate": "2026-12-23",
       "byCurrency": [
         {
           "currency": "USD",
           "gross": 1043.82,
-          "withholdingTax": -176.35,
-          "net": 867.47,
+          "withholdingTax": -104.4,
+          "net": 939.42,
           "payoutCount": 28
         },
         {
           "currency": "EUR",
           "gross": 254.8,
-          "withholdingTax": -74.54,
-          "net": 180.26,
+          "withholdingTax": -67.2,
+          "net": 187.6,
           "payoutCount": 1
         }
       ],
@@ -2322,30 +2056,6 @@
               "withholdingTax": -67.2,
               "net": 187.6,
               "payoutCount": 1
-            }
-          ]
-        },
-        {
-          "countryCode": "UNKNOWN",
-          "grossBase": 0,
-          "taxBase": -69.35,
-          "netBase": -69.35,
-          "payoutCount": 0,
-          "effectiveTaxRatePct": null,
-          "byCurrency": [
-            {
-              "currency": "EUR",
-              "gross": 0,
-              "withholdingTax": -7.34,
-              "net": -7.34,
-              "payoutCount": 0
-            },
-            {
-              "currency": "USD",
-              "gross": 0,
-              "withholdingTax": -71.95,
-              "net": -71.95,
-              "payoutCount": 0
             }
           ]
         }
@@ -2440,89 +2150,80 @@
           "netBase": 3.69,
           "payoutCount": 1,
           "effectiveTaxRatePct": 10
-        },
-        {
-          "symbol": "OTHER",
-          "yahooSymbol": null,
-          "grossBase": 0,
-          "taxBase": -69.35,
-          "netBase": -69.35,
-          "payoutCount": 0,
-          "effectiveTaxRatePct": null
         }
       ],
       "byMonth": [
         {
           "month": "2026-01",
           "grossBase": 11.19,
-          "taxBase": -8.25,
-          "netBase": 2.94
+          "taxBase": -1.12,
+          "netBase": 10.07
         },
         {
           "month": "2026-02",
           "grossBase": 3.57,
-          "taxBase": -8.5,
-          "netBase": -4.93
+          "taxBase": -0.35,
+          "netBase": 3.22
         },
         {
           "month": "2026-03",
           "grossBase": 272.22,
-          "taxBase": -37.59,
-          "netBase": 234.63
+          "taxBase": -27.22,
+          "netBase": 245
         },
         {
           "month": "2026-04",
           "grossBase": 11.32,
-          "taxBase": -12.18,
-          "netBase": -0.86
+          "taxBase": -1.13,
+          "netBase": 10.19
         },
         {
           "month": "2026-05",
           "grossBase": 3.74,
-          "taxBase": -10.99,
-          "netBase": -7.25
+          "taxBase": -0.38,
+          "netBase": 3.36
         },
         {
           "month": "2026-06",
           "grossBase": 435.78,
-          "taxBase": -96.66,
-          "netBase": 339.12
+          "taxBase": -85.3,
+          "netBase": 350.48
         },
         {
           "month": "2026-07",
           "grossBase": 19.69,
-          "taxBase": -3.79,
-          "netBase": 15.9
+          "taxBase": -1.97,
+          "netBase": 17.72
         },
         {
           "month": "2026-08",
           "grossBase": 3.76,
-          "taxBase": -2.14,
-          "netBase": 1.62
+          "taxBase": -0.38,
+          "netBase": 3.38
         },
         {
           "month": "2026-09",
           "grossBase": 180.75,
-          "taxBase": -19.83,
-          "netBase": 160.92
+          "taxBase": -18.08,
+          "netBase": 162.67
         },
         {
           "month": "2026-10",
           "grossBase": 25.3,
-          "taxBase": -4.35,
-          "netBase": 20.95
+          "taxBase": -2.53,
+          "netBase": 22.77
         },
         {
           "month": "2026-11",
           "grossBase": 3.96,
-          "taxBase": -2.33,
-          "netBase": 1.63
+          "taxBase": -0.4,
+          "netBase": 3.56
         },
         {
           "month": "2026-12",
           "grossBase": 198.25,
-          "taxBase": -21.42,
-          "netBase": 176.83
+          "taxBase": -19.82,
+          "netBase": 178.43
         }
       ]
     }
@@ -2530,11 +2231,11 @@
   "dividendLedgerMeta": {
     "source": "github",
     "path": "dividends.json",
-    "totalEntries": 80,
+    "totalEntries": 58,
     "earliestDate": "2026-01-02",
     "latestDate": "2026-12-23",
     "lastUpdatedAt": "2027-01-01T10:28:58.129Z",
-    "lastSyncedReportDate": "2026-12-31"
+    "lastSyncedReportDate": "2027-01-01"
   },
   "interestTaxByYear": [
     {
@@ -2638,6 +2339,6 @@
     "earliestDate": "2026-01-06",
     "latestDate": "2026-12-03",
     "lastUpdatedAt": "2027-01-01T10:28:59.455Z",
-    "lastSyncedReportDate": "2026-12-31"
+    "lastSyncedReportDate": "2027-01-01"
   }
 }
